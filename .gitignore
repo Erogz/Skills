@@ -1,0 +1,16 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Secrets and local config
+.env
+.env.*
+*.local
+AGENTS.md

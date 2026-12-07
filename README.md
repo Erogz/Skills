@@ -1,0 +1,122 @@
+<div align="center">
+  <img src="assets/banner.svg" alt="Skills by Erogz" width="100%">
+
+  <br>
+
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-22d3ee?style=flat-square&labelColor=0f172a" alt="MIT"></a>
+  <img src="https://img.shields.io/badge/skills-1-38bdf8?style=flat-square&labelColor=0f172a" alt="1 skill">
+  <img src="https://img.shields.io/badge/skillspector%20by%20NVIDIA-0%20risk-76b900?style=flat-square&labelColor=0f172a" alt="SkillSpector by NVIDIA, 0 risk">
+  <img src="https://img.shields.io/badge/format-SKILL.md-a78bfa?style=flat-square&labelColor=0f172a" alt="SKILL.md">
+
+  <h3>Agent skills that earn their context.</h3>
+
+  <p>
+    Small, focused packages that teach an agent one thing well.<br>
+    Every one of them is scanned, tested in a fresh session, and documented.
+  </p>
+
+  <p>
+    <a href="#install"><b>Install</b></a> ·
+    <a href="#available-skills"><b>Skills</b></a> ·
+    <a href="#quality-gate"><b>Quality gate</b></a>
+  </p>
+</div>
+
+---
+
+## 📦 Install
+
+```bash
+npx skills@1.10.1 add Erogz/Skills
+```
+
+<details>
+<summary>Manual install</summary>
+
+Copy a skill folder into your agent's skills directory:
+
+```bash
+git clone https://github.com/Erogz/Skills
+cp -r Skills/<skill-name> ~/.agents/skills/
+```
+
+Most agents read `SKILL.md` from that directory. The folder name has to match
+the `name` in the frontmatter.
+</details>
+
+## 🧩 Available skills
+
+| Skill | What it does |
+| :--- | :--- |
+| 🧪 [`heuristic-evaluation`](heuristic-evaluation/SKILL.md) | Severity-rated usability review of a screen or flow against the 10 usability heuristics. |
+
+Each folder in this repo is one skill, and every folder is self-contained.
+Nothing outside it is required.
+
+## 🚀 Use
+
+Ask in your own words:
+
+```
+review the checkout flow at https://example.com
+task: rebook an order I cancelled yesterday
+```
+
+It runs in six steps, and the report keeps that order.
+
+<img src="assets/workflow.svg" alt="Six steps: scope, states, walk, map, rate, report" width="100%">
+
+You get back a scope line, a findings table with the evidence for each finding,
+a severity from 0 to 4, the three fixes worth doing first, what already works,
+and what could not be checked. No scripts, no network calls, no dependencies.
+
+## 🧠 What a skill has to be
+
+A skill is added only if it is one of these:
+
+1. **Knowledge the model cannot guess**: an environment, a rule, a real usage
+   of a tool.
+2. **A repeated multi-step workflow**: same steps, same order, every time.
+3. **Taste or calibration**: always this format, this tone, these checks.
+
+General advice ("write good code") is not a skill. It costs context and pays
+nothing back.
+
+## 🛡️ Quality gate
+
+<img src="assets/security.svg" alt="SkillSpector by NVIDIA: 0/100 risk score, 0 findings, 100% coverage" width="100%">
+
+Every skill is scanned with [SkillSpector](https://github.com/NVIDIA/SkillSpector),
+the open-source scanner NVIDIA runs as part of its Verified Skills pipeline. A
+skill enters this repo only if it comes back clean.
+
+```bash
+skillspector scan <skill-name>/ --no-llm --fail-on-findings
+```
+
+A risk score of **0** is the bar. Anything above that is a bug: the finding gets
+fixed and the scan repeated. Known false positives are written down with their
+rule ID and reason in the commit that adds them.
+
+The repo itself is held to the same bar. It currently reports `0/100` with 0
+issues, and the scan exits `0`.
+
+## 🗂️ Layout
+
+```
+<skill-name>/
+  SKILL.md      # frontmatter + instructions
+  scripts/      # optional, runnable code
+  reference/    # optional, loaded on demand
+  VERSION       # optional, upstream pin
+```
+
+## 📚 Sources
+
+Skills that build on published material credit it in their own folder. The
+usability heuristics are Jakob Nielsen's, published by Nielsen Norman Group:
+[nngroup.com](https://www.nngroup.com/articles/ten-usability-heuristics/).
+
+## 📄 License
+
+[MIT](LICENSE) © Erogz
