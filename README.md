@@ -4,7 +4,7 @@
   <br>
 
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-22d3ee?style=flat-square&labelColor=0f172a" alt="MIT"></a>
-  <img src="https://img.shields.io/badge/skills-1-38bdf8?style=flat-square&labelColor=0f172a" alt="1 skill">
+  <img src="https://img.shields.io/badge/skills-4-38bdf8?style=flat-square&labelColor=0f172a" alt="4 skills">
   <img src="https://img.shields.io/badge/skillspector%20by%20NVIDIA-0%20risk-76b900?style=flat-square&labelColor=0f172a" alt="SkillSpector by NVIDIA, 0 risk">
   <img src="https://img.shields.io/badge/format-SKILL.md-a78bfa?style=flat-square&labelColor=0f172a" alt="SKILL.md">
 
@@ -49,8 +49,20 @@ the `name` in the frontmatter.
 | Skill | What it does |
 | :--- | :--- |
 | 🧪 [`ten-heuristics-review`](ten-heuristics-review/SKILL.md) | Severity-rated usability review of a screen or flow against the 10 usability heuristics. |
+| ♿ [`wcag-2-2-audit`](wcag-2-2-audit/SKILL.md) | Accessibility audit against WCAG 2.2 AA, with a success criterion and evidence per failure. |
+| ⚡ [`core-web-vitals-review`](core-web-vitals-review/SKILL.md) | LCP, INP and CLS review from field data, with the cause and the fix per metric. |
+| ✍️ [`interface-copy-review`](interface-copy-review/SKILL.md) | Interface copy review across buttons, labels, errors and empty states, as a before and after table. |
+
+`erogz` is the index skill. It reads the task and loads exactly one of the four
+above. Ask for it by name when you do not know which review fits.
 
 <img src="assets/ten-heuristics-review.svg" alt="ten-heuristics-review: the 10 usability heuristics by Jakob Nielsen, severity 0 to 4" width="100%">
+
+<img src="assets/wcag-2-2-audit.svg" alt="wcag-2-2-audit: WCAG 2.2 AA audit, 4.5:1 text contrast, 24x24 target size, 200% zoom" width="100%">
+
+<img src="assets/core-web-vitals-review.svg" alt="core-web-vitals-review: field data at p75, LCP 2.5s, INP 200ms, CLS 0.1" width="100%">
+
+<img src="assets/interface-copy-review.svg" alt="interface-copy-review: three part errors, one verb per action, before and after table" width="100%">
 
 Each folder in this repo is one skill, and every folder is self-contained.
 Nothing outside it is required.

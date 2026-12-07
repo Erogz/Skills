@@ -6,6 +6,8 @@ description: >
   asks for a UX review, usability audit, heuristic evaluation, "is this UI
   usable", "review this screen/flow", or wants a design checked against
   Nielsen's heuristics. Not for designing new UI.
+  Türkçe: "kullanılabilirlik incelemesi", "UX denetimi", "şu ekranı
+  değerlendir", "Nielsen kurallarına göre bak".
 license: MIT
 ---
 
