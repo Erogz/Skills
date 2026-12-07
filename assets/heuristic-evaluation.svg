@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430" role="img" aria-label="heuristic-evaluation skill: 10 usability heuristics by Jakob Nielsen, severity 0 to 4">
+  <defs>
+    <linearGradient id="hbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0f18"/>
+      <stop offset="1" stop-color="#101322"/>
+    </linearGradient>
+    <radialGradient id="hglowA" cx="0.08" cy="0.02" r="0.55">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hglowB" cx="1" cy="1" r="0.55">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hgrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0v40" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="430" fill="url(#hbg)"/>
+  <rect width="1200" height="430" fill="url(#hgrid)"/>
+  <rect width="1200" height="430" fill="url(#hglowA)"/>
+  <rect width="1200" height="430" fill="url(#hglowB)"/>
+  <rect x="0.5" y="0.5" width="1199" height="429" fill="none" stroke="#ffffff" stroke-opacity="0.09"/>
+
+  <g font-family="'Segoe UI',system-ui,-apple-system,sans-serif">
+    <!-- header -->
+    <rect x="48" y="38" width="226" height="28" rx="14" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.35"/>
+    <circle cx="66" cy="52" r="3.5" fill="#22d3ee"/>
+    <text x="80" y="56" font-size="10.5" font-weight="700" letter-spacing="2.2" fill="#7dd3fc">SKILL 01 · UX REVIEW</text>
+
+    <text x="46" y="118" font-size="40" font-weight="700" letter-spacing="-1" fill="#f8fafc">heuristic-evaluation</text>
+    <text x="48" y="146" font-size="15" fill="#94a3b8">Evidence-backed review of an existing interface, one severity per finding.</text>
+
+    <!-- credit -->
+    <rect x="48" y="176" width="430" height="156" rx="14" fill="#0b1220" stroke="#ffffff" stroke-opacity="0.10"/>
+    <circle cx="88" cy="214" r="20" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee" stroke-opacity="0.35"/>
+    <text x="88" y="219" text-anchor="middle" font-size="13" font-weight="700" fill="#67e8f9">JN</text>
+    <text x="120" y="212" font-size="17" font-weight="600" fill="#f8fafc">Jakob Nielsen</text>
+    <text x="120" y="232" font-size="12" fill="#94a3b8">Ph.D., Nielsen Norman Group</text>
+    <text x="68" y="270" font-size="12" fill="#94a3b8">Danish usability pioneer. Co-founded NN/g with Don Norman.</text>
+    <text x="68" y="289" font-size="12" fill="#94a3b8">Retired in 2023. The 10 heuristics are his, from 1994.</text>
+    <text x="68" y="311" font-size="10.5" fill="#64748b">nngroup.com/articles/ten-usability-heuristics</text>
+
+    <!-- heuristic chips, row 1 -->
+    <g fill="#0b1220" stroke="#ffffff" stroke-opacity="0.09">
+      <rect x="520" y="176" width="119" height="68" rx="12"/>
+      <rect x="648" y="176" width="119" height="68" rx="12"/>
+      <rect x="777" y="176" width="119" height="68" rx="12"/>
+      <rect x="905" y="176" width="119" height="68" rx="12"/>
+      <rect x="1033" y="176" width="119" height="68" rx="12"/>
+      <rect x="520" y="256" width="119" height="68" rx="12"/>
+      <rect x="648" y="256" width="119" height="68" rx="12"/>
+      <rect x="777" y="256" width="119" height="68" rx="12"/>
+      <rect x="905" y="256" width="119" height="68" rx="12"/>
+      <rect x="1033" y="256" width="119" height="68" rx="12"/>
+    </g>
+
+    <g font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#67e8f9">
+      <text x="534" y="198">01</text>
+      <text x="662" y="198">02</text>
+      <text x="791" y="198">03</text>
+      <text x="919" y="198">04</text>
+      <text x="1047" y="198">05</text>
+      <text x="534" y="278">06</text>
+      <text x="662" y="278">07</text>
+      <text x="791" y="278">08</text>
+      <text x="919" y="278">09</text>
+      <text x="1047" y="278">10</text>
+    </g>
+
+    <g font-size="11.5" fill="#e2e8f0">
+      <text x="534" y="218">Visibility of</text><text x="534" y="234">system status</text>
+      <text x="662" y="218">Speak the</text><text x="662" y="234">user's language</text>
+      <text x="791" y="218">User control</text><text x="791" y="234">and freedom</text>
+      <text x="919" y="218">Consistency</text><text x="919" y="234">and standards</text>
+      <text x="1047" y="218">Error</text><text x="1047" y="234">prevention</text>
+      <text x="534" y="298">Recognition</text><text x="534" y="314">over recall</text>
+      <text x="662" y="298">Flexibility</text><text x="662" y="314">and efficiency</text>
+      <text x="791" y="298">Minimal and</text><text x="791" y="314">focused design</text>
+      <text x="919" y="298">Error</text><text x="919" y="314">recovery</text>
+      <text x="1047" y="298">Help and</text><text x="1047" y="314">documentation</text>
+    </g>
+
+    <line x1="48" y1="344" x2="1152" y2="344" stroke="#ffffff" stroke-opacity="0.08"/>
+
+    <!-- severity -->
+    <text x="48" y="381" font-size="10" font-weight="700" letter-spacing="2.2" fill="#64748b">SEVERITY</text>
+    <rect x="140" y="362" width="76" height="34" rx="9" fill="#334155" fill-opacity="0.35" stroke="#64748b" stroke-opacity="0.5"/>
+    <text x="178" y="384" text-anchor="middle" font-size="13" font-weight="700" fill="#94a3b8">0</text>
+    <rect x="224" y="362" width="76" height="34" rx="9" fill="#334155" fill-opacity="0.35" stroke="#64748b" stroke-opacity="0.5"/>
+    <text x="262" y="384" text-anchor="middle" font-size="13" font-weight="700" fill="#94a3b8">1</text>
+    <rect x="308" y="362" width="76" height="34" rx="9" fill="#b45309" fill-opacity="0.25" stroke="#f59e0b" stroke-opacity="0.5"/>
+    <text x="346" y="384" text-anchor="middle" font-size="13" font-weight="700" fill="#fbbf24">2</text>
+    <rect x="392" y="362" width="76" height="34" rx="9" fill="#ea580c" fill-opacity="0.22" stroke="#fb923c" stroke-opacity="0.5"/>
+    <text x="430" y="384" text-anchor="middle" font-size="13" font-weight="700" fill="#fdba74">3</text>
+    <rect x="476" y="362" width="76" height="34" rx="9" fill="#dc2626" fill-opacity="0.22" stroke="#f87171" stroke-opacity="0.5"/>
+    <text x="514" y="384" text-anchor="middle" font-size="13" font-weight="700" fill="#fecaca">4</text>
+    <text x="578" y="384" font-size="12" fill="#94a3b8">0 not a problem · 2 minor · 4 fix before release</text>
+    <text x="1152" y="384" text-anchor="end" font-size="12" fill="#7dd3fc" fill-opacity="0.8">No evidence, no finding.</text>
+  </g>
+</svg>

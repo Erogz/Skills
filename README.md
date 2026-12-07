@@ -50,6 +50,8 @@ the `name` in the frontmatter.
 | :--- | :--- |
 | 🧪 [`heuristic-evaluation`](heuristic-evaluation/SKILL.md) | Severity-rated usability review of a screen or flow against the 10 usability heuristics. |
 
+<img src="assets/heuristic-evaluation.svg" alt="heuristic-evaluation: the 10 usability heuristics by Jakob Nielsen, severity 0 to 4" width="100%">
+
 Each folder in this repo is one skill, and every folder is self-contained.
 Nothing outside it is required.
 
@@ -113,8 +115,12 @@ issues, and the scan exits `0`.
 
 ## 📚 Sources
 
-Skills that build on published material credit it in their own folder. The
-usability heuristics are Jakob Nielsen's, published by Nielsen Norman Group:
+Skills that build on published material credit it in their own folder.
+
+The 10 usability heuristics belong to **Jakob Nielsen**, a Danish usability
+pioneer who co-founded the Nielsen Norman Group with Don Norman. He published
+this set in 1994, refining the heuristics he developed with Rolf Molich in 1990.
+Full article:
 [nngroup.com](https://www.nngroup.com/articles/ten-usability-heuristics/).
 
 ## 📄 License
