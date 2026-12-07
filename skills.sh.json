@@ -1,0 +1,23 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Reviews",
+      "description": "Evidence-based reviews of an interface that already exists.",
+      "skills": [
+        "ten-heuristics-review",
+        "wcag-2-2-audit",
+        "core-web-vitals-review",
+        "interface-copy-review"
+      ]
+    },
+    {
+      "title": "Entry point",
+      "description": "Reads the task and loads the reviews it needs.",
+      "skills": [
+        "erogz"
+      ]
+    }
+  ]
+}
