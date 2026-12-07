@@ -48,9 +48,9 @@ the `name` in the frontmatter.
 
 | Skill | What it does |
 | :--- | :--- |
-| 🧪 [`heuristic-evaluation`](heuristic-evaluation/SKILL.md) | Severity-rated usability review of a screen or flow against the 10 usability heuristics. |
+| 🧪 [`ten-heuristics-review`](ten-heuristics-review/SKILL.md) | Severity-rated usability review of a screen or flow against the 10 usability heuristics. |
 
-<img src="assets/heuristic-evaluation.svg" alt="heuristic-evaluation: the 10 usability heuristics by Jakob Nielsen, severity 0 to 4" width="100%">
+<img src="assets/ten-heuristics-review.svg" alt="ten-heuristics-review: the 10 usability heuristics by Jakob Nielsen, severity 0 to 4" width="100%">
 
 Each folder in this repo is one skill, and every folder is self-contained.
 Nothing outside it is required.

@@ -1,5 +1,5 @@
 ---
-name: heuristic-evaluation
+name: ten-heuristics-review
 description: >
   Evaluate an existing interface against Jakob Nielsen's 10 usability
   heuristics and produce a severity-rated findings report. Use when the user
@@ -9,7 +9,7 @@ description: >
 license: MIT
 ---
 
-# Heuristic Evaluation
+# Ten Heuristics Review
 
 Review an interface that already exists. This skill produces evidence-backed
 findings with a severity for each, not a checklist that ticks all ten
