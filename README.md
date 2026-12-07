@@ -53,8 +53,9 @@ the `name` in the frontmatter.
 | ⚡ [`core-web-vitals-review`](core-web-vitals-review/SKILL.md) | LCP, INP and CLS review from field data, with the cause and the fix per metric. |
 | ✍️ [`interface-copy-review`](interface-copy-review/SKILL.md) | Interface copy review across buttons, labels, errors and empty states, as a before and after table. |
 
-`erogz` is the index skill. It reads the task and loads exactly one of the four
-above. Ask for it by name when you do not know which review fits.
+`erogz` is the index skill. It reads the task and loads the reviews it needs,
+at most three, in a fixed order. Ask for it by name when you do not know which
+review fits.
 
 <img src="assets/ten-heuristics-review.svg" alt="ten-heuristics-review: the 10 usability heuristics by Jakob Nielsen, severity 0 to 4" width="100%">
 
