@@ -26,11 +26,11 @@
 
 ---
 
-## <img src="assets/icons/play.svg" width="24" height="24" alt="" align="absmiddle"> Watch
+## <sub><img src="assets/icons/play.svg" width="24" height="24" alt="" align="top"></sub> Watch
 
 https://github.com/user-attachments/assets/5a0ca455-b319-4a31-a515-0fa57c8b7fcc
 
-## <img src="assets/icons/download.svg" width="24" height="24" alt="" align="absmiddle"> Install
+## <sub><img src="assets/icons/download.svg" width="24" height="24" alt="" align="top"></sub> Install
 
 ```bash
 npx skills@1.10.1 add Erogz/Skills
@@ -50,7 +50,7 @@ Most agents read `SKILL.md` from that directory. The folder name has to match
 the `name` in the frontmatter.
 </details>
 
-## <img src="assets/icons/grid.svg" width="24" height="24" alt="" align="absmiddle"> Available skills
+## <sub><img src="assets/icons/grid.svg" width="24" height="24" alt="" align="top"></sub> Available skills
 
 | Skill | What it does |
 | :--- | :--- |
@@ -77,7 +77,7 @@ skill fits.
 Each folder in this repo is one skill, and every folder is self contained.
 Nothing outside it is required.
 
-## <img src="assets/icons/chat.svg" width="24" height="24" alt="" align="absmiddle"> Use
+## <sub><img src="assets/icons/chat.svg" width="24" height="24" alt="" align="top"></sub> Use
 
 Ask in your own words:
 
@@ -95,7 +95,7 @@ You get back a scope line, a findings table with the evidence for each finding,
 a severity from 0 to 4, the three fixes worth doing first, what already works,
 and what could not be checked. No scripts, no network calls, no dependencies.
 
-## <img src="assets/icons/target.svg" width="24" height="24" alt="" align="absmiddle"> What a skill has to be
+## <sub><img src="assets/icons/target.svg" width="24" height="24" alt="" align="top"></sub> What a skill has to be
 
 A skill is added only if it is one of these:
 
@@ -107,7 +107,7 @@ A skill is added only if it is one of these:
 General advice ("write good code") is not a skill. It costs context and pays
 nothing back.
 
-## <img src="assets/icons/scan.svg" width="24" height="24" alt="" align="absmiddle"> Quality gate
+## <sub><img src="assets/icons/scan.svg" width="24" height="24" alt="" align="top"></sub> Quality gate
 
 <img src="assets/security.svg" alt="SkillSpector by NVIDIA: 0/100 risk score, 0 findings, 100% coverage" width="100%">
 
@@ -126,7 +126,7 @@ rule ID and reason in the commit that adds them.
 The repo itself is held to the same bar. It currently reports `0/100` with 0
 issues, and the scan exits `0`.
 
-## <img src="assets/icons/folder.svg" width="24" height="24" alt="" align="absmiddle"> Layout
+## <sub><img src="assets/icons/folder.svg" width="24" height="24" alt="" align="top"></sub> Layout
 
 ```
 <skill-name>/
@@ -136,7 +136,7 @@ issues, and the scan exits `0`.
   VERSION       # optional, upstream pin
 ```
 
-## <img src="assets/icons/book.svg" width="24" height="24" alt="" align="absmiddle"> Sources
+## <sub><img src="assets/icons/book.svg" width="24" height="24" alt="" align="top"></sub> Sources
 
 Skills that build on published material credit it in their own folder.
 
@@ -151,6 +151,6 @@ ASVS 5.0, API Security Top 10:2023 and MASVS. Severity uses CVSS v4.0 from
 FIRST. All of its standard lists, playbooks and scoring rules are embedded in
 the skill folder, so it works without network access.
 
-## <img src="assets/icons/doc.svg" width="24" height="24" alt="" align="absmiddle"> License
+## <sub><img src="assets/icons/doc.svg" width="24" height="24" alt="" align="top"></sub> License
 
 [MIT](LICENSE) © Erogz
