@@ -94,6 +94,10 @@ ICONS = {
       <circle cx="7.8" cy="17.8" r="1.15" fill="{a}" stroke="none"/>
       <path d="M7.8 7.4v9.2M7.8 13.6c0-1.9 1.5-3.2 3.4-3.2h2.9"/>
     """),
+    "play": ("cyan", """
+      <rect x="5.5" y="6.5" width="13" height="11" rx="2.2"/>
+      <path d="m10.2 9.2 4.8 2.8-4.8 2.8z"/>
+    """),
 }
 
 TEMPLATE = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">

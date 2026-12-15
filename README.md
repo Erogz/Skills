@@ -17,6 +17,7 @@
 
   <p>
     <a href="#install"><b>Install</b></a> ·
+    <a href="#watch"><b>Watch</b></a> ·
     <a href="#available-skills"><b>Skills</b></a> ·
     <a href="#quality-gate"><b>Quality gate</b></a> ·
     <a href="https://erogz.github.io/Skills/"><b>Website</b></a>
@@ -24,6 +25,10 @@
 </div>
 
 ---
+
+## <img src="assets/icons/play.svg" width="24" height="24" alt="" align="absmiddle"> Watch
+
+https://github.com/user-attachments/assets/5a0ca455-b319-4a31-a515-0fa57c8b7fcc
 
 ## <img src="assets/icons/download.svg" width="24" height="24" alt="" align="absmiddle"> Install
 
