@@ -69,7 +69,7 @@ def inject(svg: pathlib.Path, payload: str) -> None:
     text = svg.read_text(encoding="utf-8")
     if "<style>@font-face" in text:
         text = re.sub(r"<style>@font-face.*?</style>", css, text, flags=re.S)
-    else:
+    elif "<defs>" in text:
         text = text.replace("<defs>", "<defs>" + css, 1)
         text = re.sub(r"(<svg[^>]*>)", r"\1\n  " + NOTE, text, count=1)
     text = text.replace("'Segoe UI',system-ui,-apple-system,sans-serif", FAMILY)
