@@ -1,4 +1,4 @@
-## <img src="https://raw.githubusercontent.com/Erogz/Skills/main/assets/icons/merge.svg" width="24" height="24" alt="" align="absmiddle"> Checklist
+## <sub><img src="https://raw.githubusercontent.com/Erogz/Skills/main/assets/icons/merge.svg" width="24" height="24" alt="" align="top"></sub> Checklist
 
 - [ ] This change touches one skill or one concern.
 - [ ] I loaded the skill in a fresh session and used it once.

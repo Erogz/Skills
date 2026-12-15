@@ -1,10 +1,10 @@
-# <img src="assets/icons/pencil.svg" width="28" height="28" alt="" align="absmiddle"> Contributing
+# <img src="assets/icons/pencil.svg" width="22" height="22" alt=""> Contributing
 
 Thanks for taking the time to improve the collection. This repo stays small on
 purpose: each skill is one self contained folder that teaches an agent one job
 well.
 
-## <img src="assets/icons/target.svg" width="24" height="24" alt="" align="absmiddle"> Before you start
+## <sub><img src="assets/icons/target.svg" width="24" height="24" alt="" align="top"></sub> Before you start
 
 A new skill is added only if it covers one of these:
 
@@ -18,7 +18,7 @@ nothing back.
 Open an issue before a new skill or a large change, so the scope is agreed
 before you write files.
 
-## <img src="assets/icons/grid.svg" width="24" height="24" alt="" align="absmiddle"> Add or change a skill
+## <sub><img src="assets/icons/grid.svg" width="24" height="24" alt="" align="top"></sub> Add or change a skill
 
 Keep every skill folder self contained. Nothing outside it may be required at
 runtime:
@@ -38,7 +38,7 @@ runtime:
 - Do not add secrets, tokens, personal paths or unpinned install commands.
 - Match the existing skill style and reference layout.
 
-## <img src="assets/icons/scan.svg" width="24" height="24" alt="" align="absmiddle"> Quality gate
+## <sub><img src="assets/icons/scan.svg" width="24" height="24" alt="" align="top"></sub> Quality gate
 
 Every skill must pass the scanner with a zero score:
 
@@ -49,7 +49,7 @@ skillspector scan <skill-name>/ --no-llm --fail-on-findings
 A skill is not ready until it has been loaded in a fresh session and used once.
 Say in the pull request what you tested and what you could not test.
 
-## <img src="assets/icons/merge.svg" width="24" height="24" alt="" align="absmiddle"> Pull requests
+## <sub><img src="assets/icons/merge.svg" width="24" height="24" alt="" align="top"></sub> Pull requests
 
 Keep one pull request to one skill or one concern. The pull request template
 has the short checklist. When you add a skill, update `README.md` with a table
