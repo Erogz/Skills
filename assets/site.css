@@ -289,6 +289,15 @@ code {
   gap: 11px;
   text-decoration: none;
   border-radius: 8px;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.tab,
+.btn,
+.copy-btn,
+.text-link {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .brand-mark {
@@ -921,7 +930,7 @@ code {
 .split {
   display: grid;
   grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
-  align-items: start;
+  align-items: center;
   gap: clamp(32px, 5vw, 72px);
 }
 
@@ -1087,6 +1096,8 @@ code {
   border-radius: 18px;
   background: var(--bg);
   overflow-x: auto;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
   line-height: 0;
 }
 
@@ -1353,12 +1364,36 @@ code {
 
   .split {
     grid-template-columns: minmax(0, 1fr);
+    align-items: start;
   }
 }
 
 @media (max-width: 640px) {
   .heading-row {
     gap: 12px;
+  }
+
+  .brand {
+    min-height: 44px;
+  }
+
+  .btn-small,
+  .copy-btn {
+    min-height: 44px;
+  }
+
+  .text-link {
+    min-height: 44px;
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+
+  .footer-inner nav {
+    gap: 4px 18px;
+  }
+
+  .footer-inner a {
+    min-height: 40px;
   }
 
   .tab {
