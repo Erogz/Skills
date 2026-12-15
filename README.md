@@ -25,7 +25,7 @@
 
 ---
 
-## 📦 Install
+## <img src="assets/icons/download.svg" width="24" height="24" alt="" align="absmiddle"> Install
 
 ```bash
 npx skills@1.10.1 add Erogz/Skills
@@ -45,15 +45,15 @@ Most agents read `SKILL.md` from that directory. The folder name has to match
 the `name` in the frontmatter.
 </details>
 
-## 🧩 Available skills
+## <img src="assets/icons/grid.svg" width="24" height="24" alt="" align="absmiddle"> Available skills
 
 | Skill | What it does |
 | :--- | :--- |
-| 🧪 [`erogz-ten-heuristics-review`](erogz-ten-heuristics-review/SKILL.md) | Severity rated usability review of a screen or flow against the 10 usability heuristics. |
-| ♿ [`erogz-wcag-2-2-audit`](erogz-wcag-2-2-audit/SKILL.md) | Accessibility audit against WCAG 2.2 AA, with a success criterion and evidence per failure. |
-| ⚡ [`erogz-core-web-vitals-review`](erogz-core-web-vitals-review/SKILL.md) | LCP, INP and CLS review from field data, with the cause and the fix per metric. |
-| ✍️ [`erogz-interface-copy-review`](erogz-interface-copy-review/SKILL.md) | Interface copy review across buttons, labels, errors and empty states, as a before and after table. |
-| 🔐 [`erogz-appsec-assessment`](erogz-appsec-assessment/SKILL.md) | Security assessment for web, API, mobile and desktop apps: permission gate, OWASP standards, verified findings with CVSS 4.0 and a fix. |
+| <img src="assets/icons/search.svg" width="20" height="20" alt="" align="absmiddle"> [`erogz-ten-heuristics-review`](erogz-ten-heuristics-review/SKILL.md) | Severity rated usability review of a screen or flow against the 10 usability heuristics. |
+| <img src="assets/icons/a11y.svg" width="20" height="20" alt="" align="absmiddle"> [`erogz-wcag-2-2-audit`](erogz-wcag-2-2-audit/SKILL.md) | Accessibility audit against WCAG 2.2 AA, with a success criterion and evidence per failure. |
+| <img src="assets/icons/gauge.svg" width="20" height="20" alt="" align="absmiddle"> [`erogz-core-web-vitals-review`](erogz-core-web-vitals-review/SKILL.md) | LCP, INP and CLS review from field data, with the cause and the fix per metric. |
+| <img src="assets/icons/type.svg" width="20" height="20" alt="" align="absmiddle"> [`erogz-interface-copy-review`](erogz-interface-copy-review/SKILL.md) | Interface copy review across buttons, labels, errors and empty states, as a before and after table. |
+| <img src="assets/icons/shield.svg" width="20" height="20" alt="" align="absmiddle"> [`erogz-appsec-assessment`](erogz-appsec-assessment/SKILL.md) | Security assessment for web, API, mobile and desktop apps: permission gate, OWASP standards, verified findings with CVSS 4.0 and a fix. |
 
 `erogz` is the index skill. It reads the task and loads the skills it needs,
 at most three, in a fixed order. Ask for it by name when you do not know which
@@ -72,7 +72,7 @@ skill fits.
 Each folder in this repo is one skill, and every folder is self contained.
 Nothing outside it is required.
 
-## 🚀 Use
+## <img src="assets/icons/chat.svg" width="24" height="24" alt="" align="absmiddle"> Use
 
 Ask in your own words:
 
@@ -90,7 +90,7 @@ You get back a scope line, a findings table with the evidence for each finding,
 a severity from 0 to 4, the three fixes worth doing first, what already works,
 and what could not be checked. No scripts, no network calls, no dependencies.
 
-## 🧠 What a skill has to be
+## <img src="assets/icons/target.svg" width="24" height="24" alt="" align="absmiddle"> What a skill has to be
 
 A skill is added only if it is one of these:
 
@@ -102,7 +102,7 @@ A skill is added only if it is one of these:
 General advice ("write good code") is not a skill. It costs context and pays
 nothing back.
 
-## 🛡️ Quality gate
+## <img src="assets/icons/scan.svg" width="24" height="24" alt="" align="absmiddle"> Quality gate
 
 <img src="assets/security.svg" alt="SkillSpector by NVIDIA: 0/100 risk score, 0 findings, 100% coverage" width="100%">
 
@@ -121,7 +121,7 @@ rule ID and reason in the commit that adds them.
 The repo itself is held to the same bar. It currently reports `0/100` with 0
 issues, and the scan exits `0`.
 
-## 🗂️ Layout
+## <img src="assets/icons/folder.svg" width="24" height="24" alt="" align="absmiddle"> Layout
 
 ```
 <skill-name>/
@@ -131,7 +131,7 @@ issues, and the scan exits `0`.
   VERSION       # optional, upstream pin
 ```
 
-## 📚 Sources
+## <img src="assets/icons/book.svg" width="24" height="24" alt="" align="absmiddle"> Sources
 
 Skills that build on published material credit it in their own folder.
 
@@ -146,6 +146,6 @@ ASVS 5.0, API Security Top 10:2023 and MASVS. Severity uses CVSS v4.0 from
 FIRST. All of its standard lists, playbooks and scoring rules are embedded in
 the skill folder, so it works without network access.
 
-## 📄 License
+## <img src="assets/icons/doc.svg" width="24" height="24" alt="" align="absmiddle"> License
 
 [MIT](LICENSE) © Erogz
