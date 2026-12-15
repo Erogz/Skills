@@ -18,7 +18,8 @@
   <p>
     <a href="#install"><b>Install</b></a> ·
     <a href="#available-skills"><b>Skills</b></a> ·
-    <a href="#quality-gate"><b>Quality gate</b></a>
+    <a href="#quality-gate"><b>Quality gate</b></a> ·
+    <a href="https://erogz.github.io/Skills/"><b>Website</b></a>
   </p>
 </div>
 

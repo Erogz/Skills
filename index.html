@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Erogz Skills | Agent skills that earn their context</title>
+  <meta name="description" content="Five focused agent skills for UX review, accessibility, web performance, interface copy and application security. One command installs them. Scanned to a 0/100 risk score. MIT licensed.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0a0f18">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Erogz Skills">
+  <meta property="og:description" content="Five focused agent skills, scanned to a 0/100 risk score and built to work offline.">
+  <meta property="og:url" content="https://erogz.github.io/Skills/">
+  <meta property="og:image" content="https://erogz.github.io/Skills/assets/banner.svg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/inter-web.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <script>document.documentElement.classList.replace("no-js", "js");</script>
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-layers" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/></g></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2 19 6v5.2c0 4.3-2.9 7.5-7 9-4.1-1.5-7-4.7-7-9V6z"/><path d="m9 11.8 2.2 2.2 3.8-4.2"/></g></symbol>
+    <symbol id="i-flow" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="7" height="6" rx="2"/><rect x="14" y="14" width="7" height="6" rx="2"/><path d="M10 7h2.5A4.5 4.5 0 0 1 17 11.5V14"/></g></symbol>
+    <symbol id="i-route" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h5l4-6h7M8 12l4 6h7"/><path d="m17 3 3 3-3 3M17 15l3 3-3 3"/></g></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v10m0 0 4-4m-4 4-4-4M5 19h14"/></g></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14m0 0-5-5m5 5 5-5"/></g></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m0 0-6-6m6 6-6 6"/></g></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 5h5v5M19 5l-8 8M10 7H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2v-4"/></g></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.2c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.41-5.25 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7"/></g></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></g></symbol>
+    <symbol id="i-a11y" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4.6" r="2"/><path d="M4 9c5 1.5 11 1.5 16 0M12 9v6M9 21l3-6 3 6"/></g></symbol>
+    <symbol id="i-gauge" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16a8 8 0 1 1 16 0"/><path d="m12 16 4-5"/><circle cx="12" cy="16" r="1.3" fill="currentColor" stroke="none"/></g></symbol>
+    <symbol id="i-type" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7V4.5h14V7M12 4.5v15M8.5 19.5h7"/></g></symbol>
+    <symbol id="i-ask" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 5.5a2.5 2.5 0 0 0-2.5-2.5h-11A2.5 2.5 0 0 0 4 5.5v8A2.5 2.5 0 0 0 6.5 16H8v4l5-4h4.5a2.5 2.5 0 0 0 2.5-2.5z"/><path d="M8 8h8M8 11.5h5"/></g></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 6H20M8.5 12H20M8.5 18H20"/><circle cx="4.5" cy="6" r="1" fill="currentColor" stroke="none"/><circle cx="4.5" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="4.5" cy="18" r="1" fill="currentColor" stroke="none"/></g></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></g></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/></g></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2.5 4.5 13.5H11l-1 8 8.5-11H12z"/></g></symbol>
+    <symbol id="i-scan" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><path d="m9 12 2.2 2.2 4-4.4"/></g></symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m5 7 5 5-5 5M12 17h7"/></g></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5a2 2 0 0 1 2-2h4l2 2.5h8a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></g></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Erogz Skills, back to top">
+        <svg class="brand-mark" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="4.5" r="2.1" fill="#22d3ee"/>
+          <circle cx="19.13" cy="9.68" r="2.1" fill="#38bdf8"/>
+          <circle cx="16.41" cy="18.07" r="2.1" fill="#f59e0b"/>
+          <circle cx="7.59" cy="18.07" r="2.1" fill="#a78bfa"/>
+          <circle cx="4.87" cy="9.68" r="2.1" fill="#fb7185"/>
+          <circle cx="12" cy="12" r="1.5" fill="#f8fafc"/>
+        </svg>
+        <span class="brand-text">Erogz <span>Skills</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#skills"><svg class="icon" width="16" height="16" aria-hidden="true"><use href="#i-layers"></use></svg>Skills</a>
+        <a href="#security"><svg class="icon" width="16" height="16" aria-hidden="true"><use href="#i-shield"></use></svg>Security</a>
+        <a href="#workflow"><svg class="icon" width="16" height="16" aria-hidden="true"><use href="#i-flow"></use></svg>Workflow</a>
+        <a href="https://github.com/Erogz/Skills" rel="noopener"><svg class="icon" width="16" height="16" aria-hidden="true"><use href="#i-github"></use></svg>GitHub</a>
+      </nav>
+      <a class="btn btn-quiet btn-small" href="#install"><svg class="icon" width="16" height="16" aria-hidden="true"><use href="#i-download"></use></svg>Install</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">Agent skills that <span class="hl">earn their context</span>.</h1>
+        <p class="lead">Five focused skills for usability, accessibility, web performance, interface copy and application security. Describe the job. <code class="inline-code">erogz</code> loads the right skill, or the smallest set that fits.</p>
+        <div class="hero-links">
+          <a class="text-link" href="#skills">Meet the five skills
+            <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#i-arrow-down"></use></svg>
+          </a>
+          <a class="text-link" href="#quality"><svg class="icon icon-lead" width="16" height="16" aria-hidden="true"><use href="#i-shield"></use></svg>How they are checked</a>
+        </div>
+      </div>
+
+      <div class="hero-install">
+        <div class="terminal" role="group" aria-label="Install command">
+          <div class="terminal-bar">
+            <span class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="terminal-title"><svg class="icon" width="13" height="13" aria-hidden="true"><use href="#i-terminal"></use></svg>install</span>
+          </div>
+          <div class="terminal-body">
+            <div class="cmd-row">
+              <code class="cmd" id="install-command-hero"><span class="prompt" aria-hidden="true">$</span> npx skills@1.10.1 add Erogz/Skills</code>
+              <button class="copy-btn" type="button" data-copy="install-command-hero" aria-label="Copy install command">
+                <svg class="icon icon-copy" width="16" height="16" aria-hidden="true"><use href="#i-copy"></use></svg>
+                <svg class="icon icon-check" width="16" height="16" aria-hidden="true"><use href="#i-check"></use></svg>
+                <span class="copy-label">Copy</span>
+              </button>
+            </div>
+            <ul class="terminal-notes" role="list">
+              <li>
+                <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#i-check"></use></svg>
+                <span>5 skills and the erogz router</span>
+              </li>
+              <li>
+                <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#i-check"></use></svg>
+                <span>SkillSpector risk score: 0/100</span>
+              </li>
+              <li>
+                <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#i-check"></use></svg>
+                <span>References included, no network needed</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="skills" aria-labelledby="skills-title">
+      <div class="section-head">
+        <div class="heading-row">
+          <svg class="icon h-icon" width="28" height="28" aria-hidden="true"><use href="#i-route"></use></svg>
+          <h2 id="skills-title">Five reviews. One router.</h2>
+        </div>
+        <p>Each folder is one skill: a <code class="inline-code">SKILL.md</code> plus the references it needs. Ask in your own words. When a task holds more than one question, erogz loads up to three skills and closes with one fix list.</p>
+      </div>
+
+      <div class="explorer" id="explorer" data-accent="cyan">
+        <div class="tabs" role="tablist" aria-label="Skills" aria-orientation="vertical">
+          <button class="tab" type="button" role="tab" id="tab-ux" aria-controls="panel-ux" aria-selected="true" tabindex="0" data-accent="cyan">
+            <span class="tab-icon" aria-hidden="true"><svg class="icon" width="18" height="18"><use href="#i-search"></use></svg></span>
+            <span class="tab-text"><span class="tab-name">UX review</span><span class="tab-skill">erogz-ten-heuristics-review</span></span>
+          </button>
+          <button class="tab" type="button" role="tab" id="tab-a11y" aria-controls="panel-a11y" aria-selected="false" tabindex="-1" data-accent="blue">
+            <span class="tab-icon" aria-hidden="true"><svg class="icon" width="18" height="18"><use href="#i-a11y"></use></svg></span>
+            <span class="tab-text"><span class="tab-name">Accessibility</span><span class="tab-skill">erogz-wcag-2-2-audit</span></span>
+          </button>
+          <button class="tab" type="button" role="tab" id="tab-vitals" aria-controls="panel-vitals" aria-selected="false" tabindex="-1" data-accent="amber">
+            <span class="tab-icon" aria-hidden="true"><svg class="icon" width="18" height="18"><use href="#i-gauge"></use></svg></span>
+            <span class="tab-text"><span class="tab-name">Web performance</span><span class="tab-skill">erogz-core-web-vitals-review</span></span>
+          </button>
+          <button class="tab" type="button" role="tab" id="tab-copy" aria-controls="panel-copy" aria-selected="false" tabindex="-1" data-accent="violet">
+            <span class="tab-icon" aria-hidden="true"><svg class="icon" width="18" height="18"><use href="#i-type"></use></svg></span>
+            <span class="tab-text"><span class="tab-name">Interface copy</span><span class="tab-skill">erogz-interface-copy-review</span></span>
+          </button>
+          <button class="tab" type="button" role="tab" id="tab-security" aria-controls="panel-security" aria-selected="false" tabindex="-1" data-accent="rose">
+            <span class="tab-icon" aria-hidden="true"><svg class="icon" width="18" height="18"><use href="#i-shield"></use></svg></span>
+            <span class="tab-text"><span class="tab-name">Security</span><span class="tab-skill">erogz-appsec-assessment</span></span>
+          </button>
+        </div>
+
+        <div class="panels">
+          <article class="panel" id="panel-ux" role="tabpanel" aria-labelledby="tab-ux" tabindex="0">
+            <figure class="panel-media">
+              <img decoding="async" src="assets/erogz-ten-heuristics-review.svg" width="1200" height="420" alt="erogz-ten-heuristics-review skill card: the 10 usability heuristics by Jakob Nielsen, severity 0 to 4.">
+            </figure>
+            <div class="panel-info">
+              <div class="info-block">
+                <h3><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-ask"></use></svg>Ask it like this</h3>
+                <p class="sample">“Review checkout step 2 as a first time buyer.”</p>
+              </div>
+              <div class="info-block">
+                <h3><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-list"></use></svg>What comes back</h3>
+                <p>A findings table with evidence for each issue, a severity from 0 to 4, the three fixes worth doing first, what already works and what could not be checked.</p>
+              </div>
+            </div>
+            <a class="text-link" href="https://github.com/Erogz/Skills/tree/main/erogz-ten-heuristics-review" rel="noopener">Open the skill folder
+              <svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-external"></use></svg>
+            </a>
+          </article>
+
+          <article class="panel" id="panel-a11y" role="tabpanel" aria-labelledby="tab-a11y" tabindex="0" hidden>
+            <figure class="panel-media">
+              <img loading="lazy" decoding="async" src="assets/erogz-wcag-2-2-audit.svg" width="1200" height="420" alt="erogz-wcag-2-2-audit skill card: WCAG 2.2 AA audit, 4.5:1 text contrast, 24x24 target size, 200% zoom.">
+            </figure>
+            <div class="panel-info">
+              <div class="info-block">
+                <h3><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-ask"></use></svg>Ask it like this</h3>
+                <p class="sample">“Check our signup form with a keyboard and a screen reader.”</p>
+              </div>
+              <div class="info-block">
+                <h3><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-list"></use></svg>What comes back</h3>
+                <p>Failures mapped to WCAG 2.2 AA criterion numbers, observed and expected behavior, severity, a fix, and lists of what was tested and what was not.</p>
+              </div>
+            </div>
+            <a class="text-link" href="https://github.com/Erogz/Skills/tree/main/erogz-wcag-2-2-audit" rel="noopener">Open the skill folder
+              <svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-external"></use></svg>
+            </a>
+          </article>
+
+          <article class="panel" id="panel-vitals" role="tabpanel" aria-labelledby="tab-vitals" tabindex="0" hidden>
+            <figure class="panel-media">
+              <img loading="lazy" decoding="async" src="assets/erogz-core-web-vitals-review.svg" width="1200" height="420" alt="erogz-core-web-vitals-review skill card: field data at p75, LCP 2.5s, INP 200ms, CLS 0.1.">
+            </figure>
+            <div class="panel-info">
+              <div class="info-block">
+                <h3><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-ask"></use></svg>Ask it like this</h3>
+                <p class="sample">“Product pages take 4.2 seconds on mobile. What is slowing them down?”</p>
+              </div>
+              <div class="info-block">
+                <h3><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-list"></use></svg>What comes back</h3>
+                <p>LCP, INP and CLS at p75 from field data, the failing phase behind each metric, its likely cause and fixes ordered by expected impact.</p>
+              </div>
+            </div>
+            <a class="text-link" href="https://github.com/Erogz/Skills/tree/main/erogz-core-web-vitals-review" rel="noopener">Open the skill folder
+              <svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-external"></use></svg>
+            </a>
+          </article>
+
+          <article class="panel" id="panel-copy" role="tabpanel" aria-labelledby="tab-copy" tabindex="0" hidden>
+            <figure class="panel-media">
+              <img loading="lazy" decoding="async" src="assets/erogz-interface-copy-review.svg" width="1200" height="420" alt="erogz-interface-copy-review skill card: three part errors, one verb per action, before and after table.">
+            </figure>
+            <div class="panel-info">
+              <div class="info-block">
+                <h3><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-ask"></use></svg>Ask it like this</h3>
+                <p class="sample">“Rewrite our error messages so people know what to do next.”</p>
+              </div>
+              <div class="info-block">
+                <h3><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-list"></use></svg>What comes back</h3>
+                <p>A before and after table with one line of reasoning per change, a consistency table for verbs and nouns, and open questions for the product team.</p>
+              </div>
+            </div>
+            <a class="text-link" href="https://github.com/Erogz/Skills/tree/main/erogz-interface-copy-review" rel="noopener">Open the skill folder
+              <svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-external"></use></svg>
+            </a>
+          </article>
+
+          <article class="panel" id="panel-security" role="tabpanel" aria-labelledby="tab-security" tabindex="0" hidden>
+            <figure class="panel-media">
+              <img loading="lazy" decoding="async" src="assets/erogz-appsec-assessment.svg" width="1200" height="420" alt="erogz-appsec-assessment skill card: security assessment for web, API, mobile and desktop, permission gate, ASVS 5.0, CVSS 4.0.">
+            </figure>
+            <div class="panel-info">
+              <div class="info-block">
+                <h3><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-ask"></use></svg>Ask it like this</h3>
+                <p class="sample">“Is our API ready for launch? We own the code.”</p>
+              </div>
+              <div class="info-block">
+                <h3><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-list"></use></svg>What comes back</h3>
+                <p>Surfaces detected from the repo, a short threat model, verified findings with CWE, CVSS 4.0, the standard reference and a fix, plus what was not tested.</p>
+              </div>
+            </div>
+            <a class="text-link" href="https://github.com/Erogz/Skills/tree/main/erogz-appsec-assessment" rel="noopener">Open the skill folder
+              <svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-external"></use></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+
+      <div class="router-demo" aria-label="Router examples">
+        <h3><span class="h3-icon" aria-hidden="true"><svg class="icon" width="18" height="18"><use href="#i-route"></use></svg></span>Say erogz, then describe the task.</h3>
+        <ul role="list">
+          <li class="route">
+            <span class="route-prompt">“Review the signup screen.”</span>
+            <svg class="icon route-arrow" width="18" height="18" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+            <span class="route-result"><code>erogz-ten-heuristics-review</code></span>
+          </li>
+          <li class="route">
+            <span class="route-prompt">“The form is slow and the errors confuse people.”</span>
+            <svg class="icon route-arrow" width="18" height="18" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+            <span class="route-result"><code>erogz-core-web-vitals-review</code><span class="plus" aria-label="and">+</span><code>erogz-interface-copy-review</code></span>
+          </li>
+          <li class="route">
+            <span class="route-prompt">“Is our API safe to launch?”</span>
+            <svg class="icon route-arrow" width="18" height="18" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+            <span class="route-result"><code>erogz-appsec-assessment</code></span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section wrap" id="security" aria-labelledby="security-title">
+      <div class="split">
+        <div class="split-copy">
+          <div class="heading-row">
+            <svg class="icon h-icon" width="28" height="28" aria-hidden="true"><use href="#i-shield"></use></svg>
+            <h2 id="security-title">Security that runs offline.</h2>
+          </div>
+          <p><code class="inline-code">erogz-appsec-assessment</code> reads the repository first and decides what it is looking at: web, API, mobile, desktop, or several at once. Before any active test it asks two questions: do you own the target, and which access tier should it use.</p>
+          <ol class="tier-list" role="list">
+            <li>
+              <div class="tier-head">
+                <span class="tier-icon" aria-hidden="true"><svg class="icon" width="17" height="17"><use href="#i-doc"></use></svg></span>
+                <span class="tier-key">Tier 1 · Low</span>
+              </div>
+              <p>Static only. Files, manifests, lockfiles and configuration. No requests.</p>
+            </li>
+            <li>
+              <div class="tier-head">
+                <span class="tier-icon" aria-hidden="true"><svg class="icon" width="17" height="17"><use href="#i-eye"></use></svg></span>
+                <span class="tier-key">Tier 2 · Normal</span>
+              </div>
+              <p>Read only requests with your own tester accounts. No state changes.</p>
+            </li>
+            <li>
+              <div class="tier-head">
+                <span class="tier-icon" aria-hidden="true"><svg class="icon" width="17" height="17"><use href="#i-bolt"></use></svg></span>
+                <span class="tier-key">Tier 3 · Full</span>
+              </div>
+              <p>Active verification with tester accounts and test data. Nothing destructive.</p>
+            </li>
+          </ol>
+          <p class="fineprint">Tier 3 still leaves out denial of service, destructive payloads, real user data and code left to run later. Every finding carries evidence, a CWE, a CVSS 4.0 score and vector, a standard reference and a fix.</p>
+        </div>
+        <div class="split-visual">
+          <div class="tree-card" role="group" aria-label="Embedded reference folders">
+            <div class="tree-head">
+              <span class="tree-title"><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-folder"></use></svg>reference/</span>
+              <span class="pill">14 files, embedded</span>
+            </div>
+            <pre class="tree"><span class="t-root">erogz-appsec-assessment/</span>
+  <span class="t-file">SKILL.md</span>
+  <span class="t-dir">reference/</span>
+    <span class="t-acc">owasp/</span>        4 files
+    <span class="t-acc">methodology/</span>  1 file
+    <span class="t-acc">playbooks/</span>    6 files
+    <span class="t-acc">scoring/</span>      2 files
+    <span class="t-acc">reporting/</span>    1 file</pre>
+            <ul class="tree-tags" role="list" aria-label="Standards included">
+              <li>OWASP Top 10:2025</li>
+              <li>ASVS 5.0</li>
+              <li>API Top 10:2023</li>
+              <li>MASVS</li>
+              <li>CVSS 4.0</li>
+              <li>STRIDE</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="workflow" aria-labelledby="workflow-title">
+      <div class="section-head">
+        <div class="heading-row">
+          <svg class="icon h-icon" width="28" height="28" aria-hidden="true"><use href="#i-flow"></use></svg>
+          <h2 id="workflow-title">Six steps. The report keeps the order.</h2>
+        </div>
+        <p>This is how <code class="inline-code">erogz-ten-heuristics-review</code> moves through an interface, from the first scope line to the final report.</p>
+      </div>
+      <figure class="diagram">
+        <img loading="lazy" decoding="async" src="assets/workflow.svg" width="1200" height="320" alt="Six steps: scope, states, walk, map, rate, report.">
+      </figure>
+    </section>
+
+    <section class="section wrap" id="quality" aria-labelledby="quality-title">
+      <div class="section-head">
+        <div class="heading-row">
+          <svg class="icon h-icon" width="28" height="28" aria-hidden="true"><use href="#i-scan"></use></svg>
+          <h2 id="quality-title">Scanned before it ships.</h2>
+        </div>
+        <p>Every skill is scanned with SkillSpector, the open source scanner NVIDIA runs as part of its Verified Skills pipeline. A skill is not merged until the score reads 0/100 and the scan exits clean.</p>
+      </div>
+      <figure class="diagram">
+        <img loading="lazy" decoding="async" src="assets/security.svg" width="1200" height="300" alt="SkillSpector by NVIDIA: 0/100 risk score, 0 findings, 100% coverage, gate passed.">
+      </figure>
+      <div class="gate-row">
+        <code class="gate-cmd">skillspector scan &lt;skill&gt;/ --no-llm --fail-on-findings</code>
+        <a class="text-link" href="https://github.com/NVIDIA/SkillSpector" rel="noopener"><svg class="icon icon-lead" width="16" height="16" aria-hidden="true"><use href="#i-github"></use></svg>SkillSpector on GitHub</a>
+      </div>
+    </section>
+
+    <section class="section wrap" id="install" aria-labelledby="install-title">
+      <div class="install-card">
+        <div class="heading-row">
+          <svg class="icon h-icon" width="28" height="28" aria-hidden="true"><use href="#i-terminal"></use></svg>
+          <h2 id="install-title">Install all five in one command.</h2>
+        </div>
+        <div class="cmd-row cmd-row-lg">
+          <code class="cmd" id="install-command-bottom"><span class="prompt" aria-hidden="true">$</span> npx skills@1.10.1 add Erogz/Skills</code>
+          <button class="copy-btn copy-btn-lg" type="button" data-copy="install-command-bottom" aria-label="Copy install command">
+            <svg class="icon icon-copy" width="18" height="18" aria-hidden="true"><use href="#i-copy"></use></svg>
+            <svg class="icon icon-check" width="18" height="18" aria-hidden="true"><use href="#i-check"></use></svg>
+            <span class="copy-label">Copy</span>
+          </button>
+        </div>
+        <p class="install-alt">Prefer to read first? Clone the repo and copy one skill folder into <code class="inline-code">~/.agents/skills/</code>.</p>
+        <div class="install-links">
+          <a class="btn btn-quiet" href="https://github.com/Erogz/Skills" rel="noopener"><svg class="icon" width="17" height="17" aria-hidden="true"><use href="#i-github"></use></svg>GitHub repo</a>
+          <a class="text-link" href="https://skills.sh/erogz/skills" rel="noopener">skills.sh listing
+            <svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-external"></use></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>MIT © 2026 Erogz</p>
+      <nav aria-label="Footer">
+        <a href="https://github.com/Erogz/Skills" rel="noopener"><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-github"></use></svg>GitHub</a>
+        <a href="LICENSE"><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-doc"></use></svg>License</a>
+        <a href="https://skills.sh/erogz/skills" rel="noopener"><svg class="icon" width="14" height="14" aria-hidden="true"><use href="#i-external"></use></svg>skills.sh</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="sr-only" id="live-region" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

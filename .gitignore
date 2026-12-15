@@ -16,4 +16,7 @@ npm-debug.log*
 AGENTS.md
 # Font build cache
 assets/fonts/.subset.woff2
-assets/fonts/*.woff2
+
+# Local working notes
+PRODUCT.md
+DESIGN.md
