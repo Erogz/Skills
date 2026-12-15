@@ -29,7 +29,7 @@ short paraphrases. The standard owns the exact wording.
   until no longer needed.
 - **2.1.1** Everything works with a keyboard. Custom widgets included.
 - **2.1.2** No keyboard trap. Modals return focus.
-- **2.2.2** Moving or auto-updating content can be paused, stopped or hidden.
+- **2.2.2** Moving or automatically updating content can be paused, stopped or hidden.
 - **2.4.3** Focus order follows the visual and reading order.
 - **2.4.7** Focus is visible on every element. A removed outline is a failure
   unless a replacement meets contrast.
@@ -40,10 +40,10 @@ short paraphrases. The standard owns the exact wording.
 - **2.5.8 (2.2)** Targets are at least 24x24 CSS px, or spaced so a 24px circle
   does not overlap the next target.
 - **3.2.3** Navigation stays in the same relative order across pages.
-- **3.2.6 (2.2)** Help mechanisms (contact, chat, self-help) keep the same
+- **3.2.6 (2.2)** Help mechanisms (contact, chat, self help) keep the same
   relative order on every page.
 - **3.3.1** Errors are described in text, not color alone, and tied to the field.
-- **3.3.7 (2.2)** No re-entry of information already given in the same process.
+- **3.3.7 (2.2)** No repeated entry of information already given in the same process.
   Allow selection or autofill.
 - **3.3.8 (2.2)** No cognitive function test in authentication. Paste and
   password managers must work.

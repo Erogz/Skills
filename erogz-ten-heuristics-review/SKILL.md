@@ -1,5 +1,5 @@
 ---
-name: ten-heuristics-review
+name: erogz-ten-heuristics-review
 description: >
   Evaluate an existing interface against Jakob Nielsen's 10 usability
   heuristics and produce a severity-rated findings report. Use when the user
@@ -13,7 +13,7 @@ license: MIT
 
 # Ten Heuristics Review
 
-Review an interface that already exists. This skill produces evidence-backed
+Review an interface that already exists. This skill produces evidence backed
 findings with a severity for each, not a checklist that ticks all ten
 heuristics.
 
@@ -33,12 +33,12 @@ stop. Never review from a description alone.
 ## 2. Inventory the states
 
 For each screen list the states that must exist: default, empty, loading,
-partial data, error, success, permission-denied, long content.
+partial data, error, success, permission denied, long content.
 
 A missing state is a finding on its own. An empty state with nothing but a
 blank page is a finished observation.
 
-## 3. Walk it as a first-time user
+## 3. Walk it as a first time user
 
 Pick one realistic task and run it start to finish. Narrate where you hesitate,
 where you are unsure what happened, and where you have to go back. Findings come

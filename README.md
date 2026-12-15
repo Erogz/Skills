@@ -4,7 +4,7 @@
   <br>
 
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-22d3ee?style=flat-square&labelColor=0f172a" alt="MIT"></a>
-  <img src="https://img.shields.io/badge/skills-4-38bdf8?style=flat-square&labelColor=0f172a" alt="4 skills">
+  <img src="https://img.shields.io/badge/skills-5-38bdf8?style=flat-square&labelColor=0f172a" alt="5 skills">
   <img src="https://img.shields.io/badge/skillspector%20by%20NVIDIA-0%20risk-76b900?style=flat-square&labelColor=0f172a" alt="SkillSpector by NVIDIA, 0 risk">
   <img src="https://img.shields.io/badge/format-SKILL.md-a78bfa?style=flat-square&labelColor=0f172a" alt="SKILL.md">
 
@@ -48,24 +48,27 @@ the `name` in the frontmatter.
 
 | Skill | What it does |
 | :--- | :--- |
-| 🧪 [`ten-heuristics-review`](ten-heuristics-review/SKILL.md) | Severity-rated usability review of a screen or flow against the 10 usability heuristics. |
-| ♿ [`wcag-2-2-audit`](wcag-2-2-audit/SKILL.md) | Accessibility audit against WCAG 2.2 AA, with a success criterion and evidence per failure. |
-| ⚡ [`core-web-vitals-review`](core-web-vitals-review/SKILL.md) | LCP, INP and CLS review from field data, with the cause and the fix per metric. |
-| ✍️ [`interface-copy-review`](interface-copy-review/SKILL.md) | Interface copy review across buttons, labels, errors and empty states, as a before and after table. |
+| 🧪 [`erogz-ten-heuristics-review`](erogz-ten-heuristics-review/SKILL.md) | Severity rated usability review of a screen or flow against the 10 usability heuristics. |
+| ♿ [`erogz-wcag-2-2-audit`](erogz-wcag-2-2-audit/SKILL.md) | Accessibility audit against WCAG 2.2 AA, with a success criterion and evidence per failure. |
+| ⚡ [`erogz-core-web-vitals-review`](erogz-core-web-vitals-review/SKILL.md) | LCP, INP and CLS review from field data, with the cause and the fix per metric. |
+| ✍️ [`erogz-interface-copy-review`](erogz-interface-copy-review/SKILL.md) | Interface copy review across buttons, labels, errors and empty states, as a before and after table. |
+| 🔐 [`erogz-appsec-assessment`](erogz-appsec-assessment/SKILL.md) | Security assessment for web, API, mobile and desktop apps: permission gate, OWASP standards, verified findings with CVSS 4.0 and a fix. |
 
-`erogz` is the index skill. It reads the task and loads the reviews it needs,
+`erogz` is the index skill. It reads the task and loads the skills it needs,
 at most three, in a fixed order. Ask for it by name when you do not know which
-review fits.
+skill fits.
 
-<img src="assets/ten-heuristics-review.svg" alt="ten-heuristics-review: the 10 usability heuristics by Jakob Nielsen, severity 0 to 4" width="100%">
+<img src="assets/erogz-ten-heuristics-review.svg" alt="erogz-ten-heuristics-review: the 10 usability heuristics by Jakob Nielsen, severity 0 to 4" width="100%">
 
-<img src="assets/wcag-2-2-audit.svg" alt="wcag-2-2-audit: WCAG 2.2 AA audit, 4.5:1 text contrast, 24x24 target size, 200% zoom" width="100%">
+<img src="assets/erogz-wcag-2-2-audit.svg" alt="erogz-wcag-2-2-audit: WCAG 2.2 AA audit, 4.5:1 text contrast, 24x24 target size, 200% zoom" width="100%">
 
-<img src="assets/core-web-vitals-review.svg" alt="core-web-vitals-review: field data at p75, LCP 2.5s, INP 200ms, CLS 0.1" width="100%">
+<img src="assets/erogz-core-web-vitals-review.svg" alt="erogz-core-web-vitals-review: field data at p75, LCP 2.5s, INP 200ms, CLS 0.1" width="100%">
 
-<img src="assets/interface-copy-review.svg" alt="interface-copy-review: three part errors, one verb per action, before and after table" width="100%">
+<img src="assets/erogz-interface-copy-review.svg" alt="erogz-interface-copy-review: three part errors, one verb per action, before and after table" width="100%">
 
-Each folder in this repo is one skill, and every folder is self-contained.
+<img src="assets/erogz-appsec-assessment.svg" alt="erogz-appsec-assessment: security assessment for web, API, mobile and desktop, permission gate, ASVS 5.0, CVSS 4.0" width="100%">
+
+Each folder in this repo is one skill, and every folder is self contained.
 Nothing outside it is required.
 
 ## 🚀 Use
@@ -77,7 +80,8 @@ review the checkout flow at https://example.com
 task: rebook an order I cancelled yesterday
 ```
 
-It runs in six steps, and the report keeps that order.
+For the usability review, the skill runs in six steps, and the report keeps
+that order.
 
 <img src="assets/workflow.svg" alt="Six steps: scope, states, walk, map, rate, report" width="100%">
 
@@ -91,7 +95,7 @@ A skill is added only if it is one of these:
 
 1. **Knowledge the model cannot guess**: an environment, a rule, a real usage
    of a tool.
-2. **A repeated multi-step workflow**: same steps, same order, every time.
+2. **A repeated multi step workflow**: same steps, same order, every time.
 3. **Taste or calibration**: always this format, this tone, these checks.
 
 General advice ("write good code") is not a skill. It costs context and pays
@@ -102,7 +106,7 @@ nothing back.
 <img src="assets/security.svg" alt="SkillSpector by NVIDIA: 0/100 risk score, 0 findings, 100% coverage" width="100%">
 
 Every skill is scanned with [SkillSpector](https://github.com/NVIDIA/SkillSpector),
-the open-source scanner NVIDIA runs as part of its Verified Skills pipeline. A
+the open source scanner NVIDIA runs as part of its Verified Skills pipeline. A
 skill enters this repo only if it comes back clean.
 
 ```bash
@@ -131,10 +135,15 @@ issues, and the scan exits `0`.
 Skills that build on published material credit it in their own folder.
 
 The 10 usability heuristics belong to **Jakob Nielsen**, a Danish usability
-pioneer who co-founded the Nielsen Norman Group with Don Norman. He published
+pioneer who cofounded the Nielsen Norman Group with Don Norman. He published
 this set in 1994, refining the heuristics he developed with Rolf Molich in 1990.
 Full article:
 [nngroup.com](https://www.nngroup.com/articles/ten-usability-heuristics/).
+
+The security assessment follows the current OWASP standards: Top 10:2025,
+ASVS 5.0, API Security Top 10:2023 and MASVS. Severity uses CVSS v4.0 from
+FIRST. All of its standard lists, playbooks and scoring rules are embedded in
+the skill folder, so it works without network access.
 
 ## 📄 License
 

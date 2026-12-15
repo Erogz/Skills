@@ -15,11 +15,11 @@ Keep the user informed about what is happening, with feedback in time.
 Look for: a background action with no progress indicator; a button that gives
 no pressed or loading state; a save that leaves the screen unchanged, so the
 user cannot tell it worked; data with no timestamp that may be stale; a
-multi-step flow with no "step 2 of 4".
+multi step flow with no "step 2 of 4".
 
 ## 2. Match between the system and the real world
 
-Speak the user's language and follow real-world order and conventions.
+Speak the user's language and follow real world order and conventions.
 
 Look for: internal jargon, database field names, or invented abbreviations in
 labels; icons whose meaning only the team knows; steps ordered by the system's
@@ -30,7 +30,7 @@ architecture instead of the user's workflow.
 Mistakes happen. Every action needs a clear exit, and destructive ones an undo.
 
 Look for: no cancel or back in a modal or long flow; delete with no undo or
-trash; auto-advance that traps the user; a wizard that cannot be left without
+trash; automatic advance that traps the user; a wizard that cannot be left without
 losing everything typed.
 
 ## 4. Consistency and standards
@@ -45,7 +45,7 @@ control that breaks platform behaviour (back navigation, Enter to submit).
 
 Stop the error before it happens; a good message is the fallback.
 
-Look for: free-text input where a constrained choice exists; a one-click action
+Look for: free text input where a constrained choice exists; a single click action
 whose effect cannot be taken back; a format the form accepts and then rejects;
 no sensible defaults; steps that force the user to carry values in their head.
 
@@ -59,7 +59,7 @@ unlabelled icons in a core task.
 
 ## 7. Flexibility and efficiency of use
 
-Shortcuts for experts, without blocking first-timers.
+Shortcuts for experts, without blocking first timers.
 
 Look for: no keyboard path for a task done many times a day; no recent or saved
 items; one rigid way to do a frequent job; no bulk action where volume is the
@@ -69,7 +69,7 @@ norm.
 
 Every extra element competes with what matters.
 
-Look for: several equal-weight calls to action; decoration where content should
+Look for: several equal weight calls to action; decoration where content should
 be; the same information repeated; instructions for a step the user has already
 passed. This is about focus, not about removing all visual design.
 
@@ -84,7 +84,7 @@ fix it.
 ## 10. Help and documentation
 
 The interface should not need docs. When it does, they must be findable,
-task-focused and concrete.
+task focused and concrete.
 
 Look for: no help at the moment of confusion; documentation describing features
 instead of tasks; help that opens a new tab and loses the user's state.

@@ -1,6 +1,6 @@
 # Interface copy rules
 
-Sources: NN/g error-message guidelines (2023), Microsoft Writing Style Guide,
+Sources: NN/g error message guidelines (2023), Microsoft Writing Style Guide,
 plain language guidance. Rules are condensed for review work.
 
 ## Buttons and links
@@ -40,7 +40,7 @@ Three parts, in order:
 | Error 422 | We could not save the address. Postal code must be 5 digits. |
 | Invalid input | Enter a phone number with the area code. |
 | Oops! Something went wrong | Your file is larger than 10 MB. Choose a smaller file. |
-| You entered the wrong date | Check-in cannot be before today. |
+| You entered the wrong date | The date cannot be before today. |
 
 - No error codes in the message. Put the code in the log.
 - No blame. "You entered" is fine only when the field is clearly the cause.

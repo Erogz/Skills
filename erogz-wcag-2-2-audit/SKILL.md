@@ -1,5 +1,5 @@
 ---
-name: wcag-2-2-audit
+name: erogz-wcag-2-2-audit
 description: >
   Audit a web interface against WCAG 2.2 level AA and report every failure with
   its success criterion, evidence and a fix. Use when the user asks for an

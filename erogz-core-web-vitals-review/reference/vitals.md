@@ -39,7 +39,7 @@ A page passes only when all three metrics are in the good range.
 | Phase | What it means | Typical fix |
 | :--- | :--- | :--- |
 | Input delay | main thread busy before the handler runs | fewer long tasks, defer scripts, yield |
-| Processing | handler and framework work | smaller updates, avoid full re-render, move work off thread |
+| Processing | handler and framework work | smaller updates, avoid full rerender, move work off thread |
 | Presentation | style and layout before paint | avoid layout thrash, batch DOM reads and writes |
 
 ### CLS

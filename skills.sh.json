@@ -4,17 +4,24 @@
   "groupings": [
     {
       "title": "Reviews",
-      "description": "Evidence-based reviews of an interface that already exists.",
+      "description": "Evidence based reviews of an interface that already exists.",
       "skills": [
-        "ten-heuristics-review",
-        "wcag-2-2-audit",
-        "core-web-vitals-review",
-        "interface-copy-review"
+        "erogz-ten-heuristics-review",
+        "erogz-wcag-2-2-audit",
+        "erogz-core-web-vitals-review",
+        "erogz-interface-copy-review"
+      ]
+    },
+    {
+      "title": "Security",
+      "description": "Application security assessment across web, API, mobile and desktop.",
+      "skills": [
+        "erogz-appsec-assessment"
       ]
     },
     {
       "title": "Entry point",
-      "description": "Reads the task and loads the reviews it needs.",
+      "description": "Reads the task and loads the skills it needs.",
       "skills": [
         "erogz"
       ]

@@ -1,5 +1,5 @@
 ---
-name: core-web-vitals-review
+name: erogz-core-web-vitals-review
 description: >
   Review a site against Core Web Vitals (LCP, INP, CLS) using field data first
   and lab data for diagnosis, then report the cause and the fix per metric. Use

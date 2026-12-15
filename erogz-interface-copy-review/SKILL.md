@@ -1,5 +1,5 @@
 ---
-name: interface-copy-review
+name: erogz-interface-copy-review
 description: >
   Review interface copy (buttons, labels, errors, empty states, confirmations,
   notifications) against plain language and consistency rules, and return a
