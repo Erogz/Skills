@@ -25,62 +25,258 @@
       <stop offset="0" stop-color="#22d3ee"/>
       <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
     </linearGradient>
+
+    <style id="motion">
+@media (prefers-reduced-motion: no-preference) {
+  .mote { transform-box: fill-box; transform-origin: center; animation: mote 9s linear infinite; }
+  .motes .mote:nth-child(1) { animation-duration: 8.6s; animation-delay: -1.77s; }
+  .motes .mote:nth-child(2) { animation-duration: 7.4s; animation-delay: -3.14s; }
+  .motes .mote:nth-child(3) { animation-duration: 9.8s; animation-delay: -4.51s; }
+  .motes .mote:nth-child(4) { animation-duration: 7.9s; animation-delay: -5.88s; }
+  .motes .mote:nth-child(5) { animation-duration: 10.4s; animation-delay: -7.25s; }
+  .motes .mote:nth-child(6) { animation-duration: 8.2s; animation-delay: -8.62s; }
+  .motes .mote:nth-child(7) { animation-duration: 9.1s; animation-delay: -0.69s; }
+  .motes .mote:nth-child(8) { animation-duration: 7.7s; animation-delay: -2.06s; }
+  .motes .mote:nth-child(9) { animation-duration: 10.8s; animation-delay: -3.43s; }
+  .motes .mote:nth-child(10) { animation-duration: 8.9s; animation-delay: -4.8s; }
+  .motes .mote:nth-child(11) { animation-duration: 11.2s; animation-delay: -6.17s; }
+  .motes .mote:nth-child(12) { animation-duration: 9.4s; animation-delay: -7.54s; }
+  .motes .mote:nth-child(13) { animation-duration: 8.6s; animation-delay: -8.91s; }
+  .motes .mote:nth-child(14) { animation-duration: 7.4s; animation-delay: -0.98s; }
+  .motes .mote:nth-child(15) { animation-duration: 9.8s; animation-delay: -2.35s; }
+  .motes .mote:nth-child(16) { animation-duration: 7.9s; animation-delay: -3.72s; }
+  .motes .mote:nth-child(17) { animation-duration: 10.4s; animation-delay: -5.09s; }
+  .motes .mote:nth-child(18) { animation-duration: 8.2s; animation-delay: -6.46s; }
+  .motes .mote:nth-child(19) { animation-duration: 9.1s; animation-delay: -7.83s; }
+  .motes .mote:nth-child(20) { animation-duration: 7.7s; animation-delay: -9.2s; }
+  .motes .mote:nth-child(21) { animation-duration: 10.8s; animation-delay: -1.27s; }
+  .motes .mote:nth-child(22) { animation-duration: 8.9s; animation-delay: -2.64s; }
+  .motes .mote:nth-child(23) { animation-duration: 11.2s; animation-delay: -4.01s; }
+  .motes .mote:nth-child(24) { animation-duration: 9.4s; animation-delay: -5.38s; }
+  .motes .mote:nth-child(25) { animation-duration: 8.6s; animation-delay: -6.75s; }
+  .motes .mote:nth-child(26) { animation-duration: 7.4s; animation-delay: -8.12s; }
+  .motes .mote:nth-child(27) { animation-duration: 9.8s; animation-delay: -9.49s; }
+  .motes .mote:nth-child(28) { animation-duration: 7.9s; animation-delay: -1.56s; }
+  .motes .mote:nth-child(29) { animation-duration: 10.4s; animation-delay: -2.93s; }
+  .motes .mote:nth-child(30) { animation-duration: 8.2s; animation-delay: -4.3s; }
+  .motes .mote:nth-child(31) { animation-duration: 9.1s; animation-delay: -5.67s; }
+  .motes .mote:nth-child(32) { animation-duration: 7.7s; animation-delay: -7.04s; }
+  .spark { transform-box: fill-box; transform-origin: center; animation: spark 5.6s ease-in-out infinite; }
+  .sparks .spark:nth-child(1) { animation-duration: 5.2s; animation-delay: -0.83s; }
+  .sparks .spark:nth-child(2) { animation-duration: 4.6s; animation-delay: -1.66s; }
+  .sparks .spark:nth-child(3) { animation-duration: 6.1s; animation-delay: -2.49s; }
+  .sparks .spark:nth-child(4) { animation-duration: 5.8s; animation-delay: -3.32s; }
+  .sparks .spark:nth-child(5) { animation-duration: 7.2s; animation-delay: -4.15s; }
+  .sparks .spark:nth-child(6) { animation-duration: 4.9s; animation-delay: -4.98s; }
+  .sparks .spark:nth-child(7) { animation-duration: 6.4s; animation-delay: -0.61s; }
+  .sparks .spark:nth-child(8) { animation-duration: 5.5s; animation-delay: -1.44s; }
+  .sparks .spark:nth-child(9) { animation-duration: 6.8s; animation-delay: -2.27s; }
+  .sparks .spark:nth-child(10) { animation-duration: 5.1s; animation-delay: -3.1s; }
+  .sparks .spark:nth-child(11) { animation-duration: 6.6s; animation-delay: -3.93s; }
+  .sparks .spark:nth-child(12) { animation-duration: 5.9s; animation-delay: -4.76s; }
+  .bokeh { transform-box: fill-box; transform-origin: center; animation: bokeh 15s ease-in-out infinite; }
+  .bokehs .bokeh:nth-child(1) { animation-duration: 15.5s; animation-delay: -2.15s; }
+  .bokehs .bokeh:nth-child(2) { animation-duration: 18.2s; animation-delay: -4.3s; }
+  .bokehs .bokeh:nth-child(3) { animation-duration: 14.4s; animation-delay: -6.45s; }
+  .bokehs .bokeh:nth-child(4) { animation-duration: 20.0s; animation-delay: -8.6s; }
+  .bokehs .bokeh:nth-child(5) { animation-duration: 16.8s; animation-delay: -10.75s; }
+  .bokehs .bokeh:nth-child(6) { animation-duration: 19.0s; animation-delay: -0.9s; }
+  .bokehs .bokeh:nth-child(7) { animation-duration: 14.9s; animation-delay: -3.05s; }
+  .bokehs .bokeh:nth-child(8) { animation-duration: 21.4s; animation-delay: -5.2s; }
+  @keyframes mote {
+    0% { opacity: 0; transform: translate3d(0, 12px, 0) scale(0.8); }
+    14% { opacity: 1; }
+    68% { opacity: 0.6; }
+    100% { opacity: 0; transform: translate3d(10px, -34px, 0) scale(1.05); }
+  }
+  @keyframes spark {
+    0%, 100% { opacity: 0; transform: scale(0.45) rotate(0deg); }
+    50% { opacity: 0.85; transform: scale(1) rotate(45deg); }
+    62% { opacity: 0.6; transform: scale(0.86) rotate(56deg); }
+  }
+  @keyframes bokeh {
+    0% { opacity: 0; transform: translate3d(0, 10px, 0) scale(0.9); }
+    24% { opacity: 1; }
+    68% { opacity: 0.62; }
+    100% { opacity: 0; transform: translate3d(20px, -24px, 0) scale(1.12); }
+  }
+  .rise { animation: rise 700ms cubic-bezier(0.23, 1, 0.32, 1) both; }
+  .rise-b { animation-delay: 70ms; }
+  .rise-c { animation-delay: 140ms; }
+  .glow-a { transform-box: fill-box; transform-origin: center; animation: glow-a 15s ease-in-out infinite alternate; }
+  .glow-b { transform-box: fill-box; transform-origin: center; animation: glow-b 18s ease-in-out infinite alternate; }
+  .halo { transform-box: fill-box; transform-origin: center; animation: halo 8s ease-in-out infinite; }
+  .dot { transform-box: fill-box; transform-origin: center; animation: dot-pulse 3.8s ease-in-out infinite; }
+  .cursor { animation: cursor 2.4s ease-in-out infinite; }
+  .sweep { animation: sweep 6.8s linear infinite; animation-delay: 0.45s; }
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(14px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes glow-a {
+    from { transform: translate(0, 0) scale(1.06); }
+    to { transform: translate(18px, -10px) scale(1.12); }
+  }
+  @keyframes glow-b {
+    from { transform: translate(0, 0) scale(1.08); }
+    to { transform: translate(-16px, 10px) scale(1.14); }
+  }
+  @keyframes halo {
+    0%, 100% { opacity: 0.72; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.03); }
+  }
+  @keyframes dot-pulse {
+    0%, 100% { opacity: 0.55; transform: scale(0.92); }
+    50% { opacity: 1; transform: scale(1.12); }
+  }
+  @keyframes cursor {
+    0%, 100% { opacity: 0.32; }
+    50% { opacity: 0.9; }
+  }
+  @keyframes sweep {
+    0%, 54% { opacity: 0; transform: translateX(-120px); }
+    56% { opacity: 0; }
+    62% { opacity: 0.12; }
+    72% { opacity: 0.12; }
+    78% { opacity: 0; transform: translateX(560px); }
+    79%, 100% { opacity: 0; transform: translateX(-120px); }
+  }
+}
+    </style>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="bcard"><rect x="620" y="152" width="508" height="216" rx="16"/></clipPath>
   </defs>
 
   <rect width="1200" height="420" fill="url(#bg)"/>
   <rect width="1200" height="420" fill="url(#grid)"/>
-  <rect width="1200" height="420" fill="url(#glowA)"/>
-  <rect width="1200" height="420" fill="url(#glowB)"/>
+  <rect class="glow-a" width="1200" height="420" fill="url(#glowA)"/>
+  <rect class="glow-b" width="1200" height="420" fill="url(#glowB)"/>
   <rect x="0.5" y="0.5" width="1199" height="419" fill="none" stroke="#ffffff" stroke-opacity="0.09"/>
 
-  <circle cx="1084" cy="156" r="150" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
-  <circle cx="1084" cy="156" r="224" fill="none" stroke="#ffffff" stroke-opacity="0.03"/>
-  <circle cx="1084" cy="156" r="306" fill="none" stroke="#ffffff" stroke-opacity="0.02"/>
+  <g class="halo">
+    <circle cx="1084" cy="156" r="150" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    <circle cx="1084" cy="156" r="224" fill="none" stroke="#ffffff" stroke-opacity="0.03"/>
+    <circle cx="1084" cy="156" r="306" fill="none" stroke="#ffffff" stroke-opacity="0.02"/>
+  </g>
+
+  <g class="motes">
+    <circle class="mote" cx="22" cy="64" r="1.5" fill="#22d3ee" fill-opacity="0.32" opacity="0"/>
+    <circle class="mote" cx="28" cy="128" r="2.0" fill="#a78bfa" fill-opacity="0.345" opacity="0"/>
+    <circle class="mote" cx="18" cy="196" r="1.4" fill="#38bdf8" fill-opacity="0.37" opacity="0"/>
+    <circle class="mote" cx="34" cy="262" r="2.2" fill="#22d3ee" fill-opacity="0.395" opacity="0"/>
+    <circle class="mote" cx="22" cy="324" r="1.5" fill="#a78bfa" fill-opacity="0.42" opacity="0"/>
+    <circle class="mote" cx="30" cy="388" r="1.8" fill="#f59e0b" fill-opacity="0.32" opacity="0"/>
+    <circle class="mote" cx="116" cy="382" r="1.3" fill="#fb7185" fill-opacity="0.345" opacity="0"/>
+    <circle class="mote" cx="218" cy="394" r="1.7" fill="#22d3ee" fill-opacity="0.37" opacity="0"/>
+    <circle class="mote" cx="320" cy="404" r="1.4" fill="#38bdf8" fill-opacity="0.395" opacity="0"/>
+    <circle class="mote" cx="430" cy="398" r="1.6" fill="#a78bfa" fill-opacity="0.42" opacity="0"/>
+    <circle class="mote" cx="520" cy="386" r="1.2" fill="#f59e0b" fill-opacity="0.32" opacity="0"/>
+    <circle class="mote" cx="566" cy="338" r="1.8" fill="#22d3ee" fill-opacity="0.345" opacity="0"/>
+    <circle class="mote" cx="580" cy="246" r="1.5" fill="#a78bfa" fill-opacity="0.37" opacity="0"/>
+    <circle class="mote" cx="596" cy="154" r="1.6" fill="#38bdf8" fill-opacity="0.395" opacity="0"/>
+    <circle class="mote" cx="570" cy="86" r="1.3" fill="#22d3ee" fill-opacity="0.42" opacity="0"/>
+    <circle class="mote" cx="548" cy="38" r="1.5" fill="#a78bfa" fill-opacity="0.32" opacity="0"/>
+    <circle class="mote" cx="660" cy="22" r="1.4" fill="#f59e0b" fill-opacity="0.345" opacity="0"/>
+    <circle class="mote" cx="735" cy="16" r="1.6" fill="#22d3ee" fill-opacity="0.37" opacity="0"/>
+    <circle class="mote" cx="820" cy="14" r="1.2" fill="#a78bfa" fill-opacity="0.395" opacity="0"/>
+    <circle class="mote" cx="900" cy="20" r="1.5" fill="#38bdf8" fill-opacity="0.42" opacity="0"/>
+    <circle class="mote" cx="985" cy="12" r="1.4" fill="#22d3ee" fill-opacity="0.32" opacity="0"/>
+    <circle class="mote" cx="1065" cy="18" r="1.6" fill="#f59e0b" fill-opacity="0.345" opacity="0"/>
+    <circle class="mote" cx="1142" cy="32" r="1.4" fill="#fb7185" fill-opacity="0.37" opacity="0"/>
+    <circle class="mote" cx="1182" cy="110" r="1.8" fill="#22d3ee" fill-opacity="0.395" opacity="0"/>
+    <circle class="mote" cx="1170" cy="180" r="1.3" fill="#a78bfa" fill-opacity="0.42" opacity="0"/>
+    <circle class="mote" cx="1188" cy="252" r="1.7" fill="#38bdf8" fill-opacity="0.32" opacity="0"/>
+    <circle class="mote" cx="1168" cy="326" r="1.5" fill="#f59e0b" fill-opacity="0.345" opacity="0"/>
+    <circle class="mote" cx="1182" cy="392" r="1.9" fill="#22d3ee" fill-opacity="0.37" opacity="0"/>
+    <circle class="mote" cx="1120" cy="410" r="1.4" fill="#a78bfa" fill-opacity="0.395" opacity="0"/>
+    <circle class="mote" cx="1020" cy="412" r="1.3" fill="#38bdf8" fill-opacity="0.42" opacity="0"/>
+    <circle class="mote" cx="920" cy="410" r="1.5" fill="#fb7185" fill-opacity="0.32" opacity="0"/>
+    <circle class="mote" cx="1010" cy="70" r="1.4" fill="#22d3ee" fill-opacity="0.345" opacity="0"/>
+    <circle class="mote" cx="1120" cy="130" r="1.6" fill="#a78bfa" fill-opacity="0.37" opacity="0"/>
+    <circle class="mote" cx="980" cy="120" r="1.2" fill="#f59e0b" fill-opacity="0.395" opacity="0"/>
+  </g>
+  <g class="sparks">
+    <g class="spark" opacity="0"><path d="M0 -5 L1.15 -1.15 L5 0 L1.15 1.15 L0 5 L-1.15 1.15 L-5 0 L-1.15 -1.15 Z" fill="#22d3ee" fill-opacity="0.9" transform="translate(78 26) scale(0.85)"/></g>
+    <g class="spark" opacity="0"><path d="M0 -5 L1.15 -1.15 L5 0 L1.15 1.15 L0 5 L-1.15 1.15 L-5 0 L-1.15 -1.15 Z" fill="#a78bfa" fill-opacity="0.9" transform="translate(160 400) scale(0.7)"/></g>
+    <g class="spark" opacity="0"><path d="M0 -5 L1.15 -1.15 L5 0 L1.15 1.15 L0 5 L-1.15 1.15 L-5 0 L-1.15 -1.15 Z" fill="#38bdf8" fill-opacity="0.9" transform="translate(274 32) scale(0.65)"/></g>
+    <g class="spark" opacity="0"><path d="M0 -5 L1.15 -1.15 L5 0 L1.15 1.15 L0 5 L-1.15 1.15 L-5 0 L-1.15 -1.15 Z" fill="#22d3ee" fill-opacity="0.9" transform="translate(464 22) scale(0.8)"/></g>
+    <g class="spark" opacity="0"><path d="M0 -5 L1.15 -1.15 L5 0 L1.15 1.15 L0 5 L-1.15 1.15 L-5 0 L-1.15 -1.15 Z" fill="#f59e0b" fill-opacity="0.9" transform="translate(636 34) scale(0.75)"/></g>
+    <g class="spark" opacity="0"><path d="M0 -5 L1.15 -1.15 L5 0 L1.15 1.15 L0 5 L-1.15 1.15 L-5 0 L-1.15 -1.15 Z" fill="#a78bfa" fill-opacity="0.9" transform="translate(806 30) scale(0.6)"/></g>
+    <g class="spark" opacity="0"><path d="M0 -5 L1.15 -1.15 L5 0 L1.15 1.15 L0 5 L-1.15 1.15 L-5 0 L-1.15 -1.15 Z" fill="#22d3ee" fill-opacity="0.9" transform="translate(1030 28) scale(0.7)"/></g>
+    <g class="spark" opacity="0"><path d="M0 -5 L1.15 -1.15 L5 0 L1.15 1.15 L0 5 L-1.15 1.15 L-5 0 L-1.15 -1.15 Z" fill="#38bdf8" fill-opacity="0.9" transform="translate(1138 210) scale(0.75)"/></g>
+    <g class="spark" opacity="0"><path d="M0 -5 L1.15 -1.15 L5 0 L1.15 1.15 L0 5 L-1.15 1.15 L-5 0 L-1.15 -1.15 Z" fill="#f59e0b" fill-opacity="0.9" transform="translate(1080 396) scale(0.65)"/></g>
+    <g class="spark" opacity="0"><path d="M0 -5 L1.15 -1.15 L5 0 L1.15 1.15 L0 5 L-1.15 1.15 L-5 0 L-1.15 -1.15 Z" fill="#fb7185" fill-opacity="0.9" transform="translate(470 380) scale(0.6)"/></g>
+  </g>
+  <g class="bokehs">
+    <circle class="bokeh" cx="96" cy="34" r="9" fill="#22d3ee" fill-opacity="0.05" opacity="0"/>
+    <circle class="bokeh" cx="42" cy="212" r="8" fill="#a78bfa" fill-opacity="0.058" opacity="0"/>
+    <circle class="bokeh" cx="108" cy="402" r="7" fill="#38bdf8" fill-opacity="0.066" opacity="0"/>
+    <circle class="bokeh" cx="596" cy="64" r="11" fill="#22d3ee" fill-opacity="0.05" opacity="0"/>
+    <circle class="bokeh" cx="598" cy="362" r="9" fill="#a78bfa" fill-opacity="0.058" opacity="0"/>
+    <circle class="bokeh" cx="1126" cy="392" r="10" fill="#22d3ee" fill-opacity="0.066" opacity="0"/>
+    <circle class="bokeh" cx="1166" cy="64" r="8" fill="#f59e0b" fill-opacity="0.05" opacity="0"/>
+    <circle class="bokeh" cx="764" cy="22" r="7" fill="#fb7185" fill-opacity="0.058" opacity="0"/>
+  </g>
 
   <g font-family="Inter,Inter,Inter,Inter,'Segoe UI',system-ui,-apple-system,sans-serif">
-    <rect x="64" y="54" width="208" height="30" rx="15" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.35"/>
-    <circle cx="84" cy="69" r="3.5" fill="#22d3ee"/>
-    <text x="99" y="73.5" font-size="11.5" font-weight="700" letter-spacing="2.6" fill="#7dd3fc">AGENT SKILLS</text>
+    <g class="rise rise-a">
+      <rect x="64" y="54" width="208" height="30" rx="15" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.35"/>
+      <circle cx="84" cy="69" r="3.5" fill="#22d3ee"/>
+      <text x="99" y="73.5" font-size="11.5" font-weight="700" letter-spacing="2.6" fill="#7dd3fc">AGENT SKILLS</text>
 
-    <text x="58" y="196" font-size="96" font-weight="700" letter-spacing="-4" fill="url(#title)">skills</text>
-    <rect x="64" y="224" width="200" height="3" rx="1.5" fill="url(#rule)"/>
+      <text x="58" y="196" font-size="96" font-weight="700" letter-spacing="-4" fill="url(#title)">skills</text>
+      <rect x="64" y="224" width="200" height="3" rx="1.5" fill="url(#rule)"/>
 
-    <text x="64" y="266" font-size="17" fill="#94a3b8">Small, focused skills for real work.</text>
-    <text x="64" y="292" font-size="17" fill="#94a3b8">Scanned, tested, documented, one folder each.</text>
+      <text x="64" y="266" font-size="17" fill="#94a3b8">Small, focused skills for real work.</text>
+      <text x="64" y="292" font-size="17" fill="#94a3b8">Scanned, tested, documented, one folder each.</text>
 
-    <text x="64" y="354" font-size="14" fill="#64748b">by <tspan fill="#cbd5e1" font-weight="600">Erogz</tspan>  ·  MIT</text>
+      <text x="64" y="354" font-size="14" fill="#64748b">by <tspan fill="#cbd5e1" font-weight="600">Erogz</tspan>  ·  MIT</text>
+    </g>
 
-    <rect x="795" y="40" width="93" height="30" rx="15" fill="#0b1220" stroke="#22d3ee" stroke-opacity="0.32"/>
-    <circle cx="811" cy="55" r="3.5" fill="#22d3ee"/>
-    <text x="822" y="59.5" font-size="12.5" font-weight="600" fill="#cbd5e1">UX review</text>
-    <rect x="898" y="40" width="120" height="30" rx="15" fill="#0b1220" stroke="#38bdf8" stroke-opacity="0.32"/>
-    <circle cx="914" cy="55" r="3.5" fill="#38bdf8"/>
-    <text x="925" y="59.5" font-size="12.5" font-weight="600" fill="#cbd5e1">Accessibility</text>
-    <rect x="1028" y="40" width="100" height="30" rx="15" fill="#0b1220" stroke="#f59e0b" stroke-opacity="0.32"/>
-    <circle cx="1044" cy="55" r="3.5" fill="#f59e0b"/>
-    <text x="1055" y="59.5" font-size="12.5" font-weight="600" fill="#cbd5e1">Web vitals</text>
-    <rect x="905" y="78" width="126" height="30" rx="15" fill="#0b1220" stroke="#a78bfa" stroke-opacity="0.32"/>
-    <circle cx="921" cy="93" r="3.5" fill="#a78bfa"/>
-    <text x="932" y="97.5" font-size="12.5" font-weight="600" fill="#cbd5e1">Interface copy</text>
-    <rect x="1041" y="78" width="87" height="30" rx="15" fill="#0b1220" stroke="#fb7185" stroke-opacity="0.32"/>
-    <circle cx="1057" cy="93" r="3.5" fill="#fb7185"/>
-    <text x="1068" y="97.5" font-size="12.5" font-weight="600" fill="#cbd5e1">Security</text>
+    <g class="rise rise-b">
+      <rect x="795" y="40" width="93" height="30" rx="15" fill="#0b1220" stroke="#22d3ee" stroke-opacity="0.32"/>
+      <circle class="dot d1" cx="811" cy="55" r="3.5" fill="#22d3ee"/>
+      <text x="822" y="59.5" font-size="12.5" font-weight="600" fill="#cbd5e1">UX review</text>
+      <rect x="898" y="40" width="120" height="30" rx="15" fill="#0b1220" stroke="#38bdf8" stroke-opacity="0.32"/>
+      <circle class="dot d2" cx="914" cy="55" r="3.5" fill="#38bdf8"/>
+      <text x="925" y="59.5" font-size="12.5" font-weight="600" fill="#cbd5e1">Accessibility</text>
+      <rect x="1028" y="40" width="100" height="30" rx="15" fill="#0b1220" stroke="#f59e0b" stroke-opacity="0.32"/>
+      <circle class="dot d3" cx="1044" cy="55" r="3.5" fill="#f59e0b"/>
+      <text x="1055" y="59.5" font-size="12.5" font-weight="600" fill="#cbd5e1">Web vitals</text>
+      <rect x="905" y="78" width="126" height="30" rx="15" fill="#0b1220" stroke="#a78bfa" stroke-opacity="0.32"/>
+      <circle class="dot d4" cx="921" cy="93" r="3.5" fill="#a78bfa"/>
+      <text x="932" y="97.5" font-size="12.5" font-weight="600" fill="#cbd5e1">Interface copy</text>
+      <rect x="1041" y="78" width="87" height="30" rx="15" fill="#0b1220" stroke="#fb7185" stroke-opacity="0.32"/>
+      <circle class="dot d5" cx="1057" cy="93" r="3.5" fill="#fb7185"/>
+      <text x="1068" y="97.5" font-size="12.5" font-weight="600" fill="#cbd5e1">Security</text>
 
-    <rect x="920" y="124" width="208" height="28" rx="14" fill="#0d1608" stroke="#76b900" stroke-opacity="0.45"/>
-    <circle cx="938" cy="138" r="3.5" fill="#76b900"/>
-    <text x="950" y="142.5" font-size="12" font-weight="600" fill="#b8e06a">0/100 risk · SkillSpector scan</text>
+      <rect x="920" y="124" width="208" height="28" rx="14" fill="#0d1608" stroke="#76b900" stroke-opacity="0.45"/>
+      <circle class="dot db" cx="938" cy="138" r="3.5" fill="#76b900"/>
+      <text x="950" y="142.5" font-size="12" font-weight="600" fill="#b8e06a">0/100 risk · SkillSpector scan</text>
+    </g>
 
-    <rect x="624" y="160" width="504" height="212" rx="16" fill="#05080e" fill-opacity="0.55"/>
-    <rect x="620" y="152" width="508" height="216" rx="16" fill="#0b1220" stroke="#ffffff" stroke-opacity="0.10"/>
+    <g class="rise rise-c">
+      <rect x="624" y="160" width="504" height="212" rx="16" fill="#05080e" fill-opacity="0.55"/>
+      <rect x="620" y="152" width="508" height="216" rx="16" fill="#0b1220" stroke="#ffffff" stroke-opacity="0.10"/>
+      <g clip-path="url(#bcard)">
+        <g class="sweep" opacity="0">
+          <rect x="560" y="152" width="180" height="216" fill="url(#sheen)"/>
+        </g>
+      </g>
 
-    <circle cx="648" cy="180" r="5" fill="#ef4444" fill-opacity="0.75"/>
-    <circle cx="668" cy="180" r="5" fill="#f59e0b" fill-opacity="0.75"/>
-    <circle cx="688" cy="180" r="5" fill="#22c55e" fill-opacity="0.75"/>
-    <line x1="620" y1="198" x2="1128" y2="198" stroke="#ffffff" stroke-opacity="0.07"/>
+      <circle cx="648" cy="180" r="5" fill="#ef4444" fill-opacity="0.75"/>
+      <circle cx="668" cy="180" r="5" fill="#f59e0b" fill-opacity="0.75"/>
+      <circle cx="688" cy="180" r="5" fill="#22c55e" fill-opacity="0.75"/>
+      <line x1="620" y1="198" x2="1128" y2="198" stroke="#ffffff" stroke-opacity="0.07"/>
 
-    <text x="646" y="242" font-family="ui-monospace,Consolas,'Cascadia Code',monospace" font-size="16.5"><tspan fill="#22d3ee">$</tspan><tspan fill="#e2e8f0"> npx skills@1.10.1 add Erogz/Skills</tspan></text>
-    <text x="646" y="280" font-family="ui-monospace,Consolas,'Cascadia Code',monospace" font-size="14.5" fill="#64748b"># 5 skills, every one scanned: 0 risk score</text>
-    <text x="646" y="306" font-family="ui-monospace,Consolas,'Cascadia Code',monospace" font-size="14.5" fill="#64748b"># the security review works offline</text>
-    <rect x="646" y="326" width="9" height="17" fill="#22d3ee" fill-opacity="0.7"/>
+      <text x="646" y="242" font-family="ui-monospace,Consolas,'Cascadia Code',monospace" font-size="16.5"><tspan fill="#22d3ee">$</tspan><tspan fill="#e2e8f0"> npx skills@1.10.1 add Erogz/Skills</tspan></text>
+      <text x="646" y="280" font-family="ui-monospace,Consolas,'Cascadia Code',monospace" font-size="14.5" fill="#64748b"># 5 skills, every one scanned: 0 risk score</text>
+      <text x="646" y="306" font-family="ui-monospace,Consolas,'Cascadia Code',monospace" font-size="14.5" fill="#64748b"># the security review works offline</text>
+      <rect class="cursor" x="646" y="326" width="9" height="17" fill="#22d3ee" fill-opacity="0.7"/>
+    </g>
   </g>
 </svg>

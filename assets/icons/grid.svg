@@ -1,9 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <defs>
+    <clipPath id="tile"><rect x="0.5" y="0.5" width="23" height="23" rx="6"/></clipPath>
+    <style id="motion">
+@media (prefers-reduced-motion: no-preference) {
+  .anim { transform-box: fill-box; transform-origin: center; }
+  .grid-cell { animation: grid-pop 5.2s ease-in-out infinite; }
+  .g2 { animation-delay: 0.18s; }
+  .g3 { animation-delay: 0.36s; }
+  .g4 { animation-delay: 0.54s; }
+  @keyframes grid-pop {
+    0%, 66%, 100% { transform: scale(1); }
+    74% { transform: scale(1.12); }
+    82% { transform: scale(1); }
+  }
+  .glint { transform-box: fill-box; transform-origin: center; animation: glint 7.2s linear infinite; animation-delay: -0.80s; }
+  @keyframes glint {
+    0%, 80% { opacity: 0; transform: translateX(-12px); }
+    84% { opacity: 0.32; }
+    90% { opacity: 0.32; transform: translateX(12px); }
+    92%, 100% { opacity: 0; transform: translateX(12px); }
+  }
+}
+    </style>
+  </defs>
   <rect x="0.5" y="0.5" width="23" height="23" rx="6" fill="#0b1220" stroke="#38bdf8" stroke-opacity="0.38"/>
   <g fill="none" stroke="#38bdf8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="6" y="6" width="5.2" height="5.2" rx="1.3"/>
-    <rect x="12.8" y="6" width="5.2" height="5.2" rx="1.3"/>
-    <rect x="6" y="12.8" width="5.2" height="5.2" rx="1.3"/>
-    <rect x="12.8" y="12.8" width="5.2" height="5.2" rx="1.3"/>
+    <rect class="anim grid-cell g1" x="6" y="6" width="5.2" height="5.2" rx="1.3"/>
+    <rect class="anim grid-cell g2" x="12.8" y="6" width="5.2" height="5.2" rx="1.3"/>
+    <rect class="anim grid-cell g3" x="6" y="12.8" width="5.2" height="5.2" rx="1.3"/>
+    <rect class="anim grid-cell g4" x="12.8" y="12.8" width="5.2" height="5.2" rx="1.3"/>
+  </g>
+  <g clip-path="url(#tile)">
+    <g class="glint" opacity="0">
+      <rect x="-4" y="-30" width="5" height="84" fill="#ffffff" fill-opacity="0.85" transform="rotate(24 12 12)"/>
+    </g>
   </g>
 </svg>

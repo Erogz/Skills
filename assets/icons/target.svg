@@ -1,8 +1,43 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <defs>
+    <clipPath id="tile"><rect x="0.5" y="0.5" width="23" height="23" rx="6"/></clipPath>
+    <style id="motion">
+@media (prefers-reduced-motion: no-preference) {
+  .anim { transform-box: fill-box; transform-origin: center; }
+  .target-ring { animation: target-ring 4.6s ease-in-out infinite; }
+  .target-mid { animation: target-mid 4.6s ease-in-out infinite; }
+  .target-dot { animation: target-dot 2.8s ease-in-out infinite; }
+  @keyframes target-ring {
+    0%, 100% { opacity: 0.72; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.08); }
+  }
+  @keyframes target-mid {
+    0%, 100% { opacity: 0.85; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.04); }
+  }
+  @keyframes target-dot {
+    0%, 100% { opacity: 0.5; }
+    50% { opacity: 1; }
+  }
+  .glint { transform-box: fill-box; transform-origin: center; animation: glint 7.2s linear infinite; animation-delay: -0.00s; }
+  @keyframes glint {
+    0%, 80% { opacity: 0; transform: translateX(-12px); }
+    84% { opacity: 0.32; }
+    90% { opacity: 0.32; transform: translateX(12px); }
+    92%, 100% { opacity: 0; transform: translateX(12px); }
+  }
+}
+    </style>
+  </defs>
   <rect x="0.5" y="0.5" width="23" height="23" rx="6" fill="#0b1220" stroke="#a78bfa" stroke-opacity="0.38"/>
   <g fill="none" stroke="#a78bfa" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="12" cy="12" r="5.6"/>
-    <circle cx="12" cy="12" r="2.8"/>
-    <circle cx="12" cy="12" r="0.9" fill="#a78bfa" stroke="none"/>
+    <circle class="anim target-ring" cx="12" cy="12" r="5.6"/>
+    <circle class="anim target-mid" cx="12" cy="12" r="2.8"/>
+    <circle class="target-dot" cx="12" cy="12" r="0.9" fill="#a78bfa" stroke="none"/>
+  </g>
+  <g clip-path="url(#tile)">
+    <g class="glint" opacity="0">
+      <rect x="-4" y="-30" width="5" height="84" fill="#ffffff" fill-opacity="0.85" transform="rotate(24 12 12)"/>
+    </g>
   </g>
 </svg>

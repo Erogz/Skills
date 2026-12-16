@@ -1,7 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <defs>
+    <clipPath id="tile"><rect x="0.5" y="0.5" width="23" height="23" rx="6"/></clipPath>
+    <style id="motion">
+@media (prefers-reduced-motion: no-preference) {
+  .anim { transform-box: fill-box; transform-origin: center; }
+  .pencil { animation: pencil-wiggle 3.8s ease-in-out infinite; }
+  @keyframes pencil-wiggle {
+    0%, 100% { transform: rotate(-4deg); }
+    50% { transform: rotate(4deg); }
+  }
+  .glint { transform-box: fill-box; transform-origin: center; animation: glint 7.2s linear infinite; animation-delay: -4.80s; }
+  @keyframes glint {
+    0%, 80% { opacity: 0; transform: translateX(-12px); }
+    84% { opacity: 0.32; }
+    90% { opacity: 0.32; transform: translateX(12px); }
+    92%, 100% { opacity: 0; transform: translateX(12px); }
+  }
+}
+    </style>
+  </defs>
   <rect x="0.5" y="0.5" width="23" height="23" rx="6" fill="#0b1220" stroke="#22d3ee" stroke-opacity="0.38"/>
   <g fill="none" stroke="#22d3ee" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M6.4 17.6l1.4-4.1 6.7-6.7 3 3-6.7 6.7z"/>
-    <path d="M7.8 13.5l3 3M13.4 7.9l3 3"/>
+    <g class="anim pencil">
+      <path d="M6.4 17.6l1.4-4.1 6.7-6.7 3 3-6.7 6.7z"/>
+      <path d="M7.8 13.5l3 3M13.4 7.9l3 3"/>
+    </g>
+  </g>
+  <g clip-path="url(#tile)">
+    <g class="glint" opacity="0">
+      <rect x="-4" y="-30" width="5" height="84" fill="#ffffff" fill-opacity="0.85" transform="rotate(24 12 12)"/>
+    </g>
   </g>
 </svg>

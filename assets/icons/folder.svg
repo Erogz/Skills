@@ -1,6 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <defs>
+    <clipPath id="tile"><rect x="0.5" y="0.5" width="23" height="23" rx="6"/></clipPath>
+    <style id="motion">
+@media (prefers-reduced-motion: no-preference) {
+  .anim { transform-box: fill-box; transform-origin: center; }
+  .folder { animation: folder-wiggle 4.8s ease-in-out infinite; }
+  @keyframes folder-wiggle {
+    0%, 100% { transform: rotate(-2.5deg); }
+    50% { transform: rotate(2.5deg); }
+  }
+  .glint { transform-box: fill-box; transform-origin: center; animation: glint 7.2s linear infinite; animation-delay: -1.60s; }
+  @keyframes glint {
+    0%, 80% { opacity: 0; transform: translateX(-12px); }
+    84% { opacity: 0.32; }
+    90% { opacity: 0.32; transform: translateX(12px); }
+    92%, 100% { opacity: 0; transform: translateX(12px); }
+  }
+}
+    </style>
+  </defs>
   <rect x="0.5" y="0.5" width="23" height="23" rx="6" fill="#0b1220" stroke="#fb7185" stroke-opacity="0.38"/>
   <g fill="none" stroke="#fb7185" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M5.5 8.2a1.7 1.7 0 0 1 1.7-1.7h2.8l1.4 1.8h5.4a1.7 1.7 0 0 1 1.7 1.7v5.8a1.7 1.7 0 0 1-1.7 1.7H7.2a1.7 1.7 0 0 1-1.7-1.7z"/>
+    <path class="anim folder" d="M5.5 8.2a1.7 1.7 0 0 1 1.7-1.7h2.8l1.4 1.8h5.4a1.7 1.7 0 0 1 1.7 1.7v5.8a1.7 1.7 0 0 1-1.7 1.7H7.2a1.7 1.7 0 0 1-1.7-1.7z"/>
+  </g>
+  <g clip-path="url(#tile)">
+    <g class="glint" opacity="0">
+      <rect x="-4" y="-30" width="5" height="84" fill="#ffffff" fill-opacity="0.85" transform="rotate(24 12 12)"/>
+    </g>
   </g>
 </svg>

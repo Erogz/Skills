@@ -1,7 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <defs>
+    <clipPath id="tile"><rect x="0.5" y="0.5" width="23" height="23" rx="6"/></clipPath>
+    <style id="motion">
+@media (prefers-reduced-motion: no-preference) {
+  .anim { transform-box: fill-box; transform-origin: center; }
+  .doc-sheet { animation: doc-float 5s ease-in-out infinite; }
+  .doc-lines { animation: doc-lines 4.2s ease-in-out infinite; }
+  @keyframes doc-float {
+    0%, 100% { transform: translateY(-0.5px); }
+    50% { transform: translateY(0.5px); }
+  }
+  @keyframes doc-lines {
+    0%, 100% { opacity: 0.55; }
+    50% { opacity: 1; }
+  }
+  .glint { transform-box: fill-box; transform-origin: center; animation: glint 7.2s linear infinite; animation-delay: -3.20s; }
+  @keyframes glint {
+    0%, 80% { opacity: 0; transform: translateX(-12px); }
+    84% { opacity: 0.32; }
+    90% { opacity: 0.32; transform: translateX(12px); }
+    92%, 100% { opacity: 0; transform: translateX(12px); }
+  }
+}
+    </style>
+  </defs>
   <rect x="0.5" y="0.5" width="23" height="23" rx="6" fill="#0b1220" stroke="#f8fafc" stroke-opacity="0.38"/>
   <g fill="none" stroke="#f8fafc" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M8.2 5.5h5.3l2.7 2.7v8.6a1.7 1.7 0 0 1-1.7 1.7H8.2a1.7 1.7 0 0 1-1.7-1.7V7.2a1.7 1.7 0 0 1 1.7-1.7z"/>
-    <path d="M13.5 5.5v2.7h2.7M9.4 12h4.4M9.4 14.8h3"/>
+    <path class="anim doc-sheet" d="M8.2 5.5h5.3l2.7 2.7v8.6a1.7 1.7 0 0 1-1.7 1.7H8.2a1.7 1.7 0 0 1-1.7-1.7V7.2a1.7 1.7 0 0 1 1.7-1.7z"/>
+    <path class="doc-lines" d="M13.5 5.5v2.7h2.7M9.4 12h4.4M9.4 14.8h3"/>
+  </g>
+  <g clip-path="url(#tile)">
+    <g class="glint" opacity="0">
+      <rect x="-4" y="-30" width="5" height="84" fill="#ffffff" fill-opacity="0.85" transform="rotate(24 12 12)"/>
+    </g>
   </g>
 </svg>

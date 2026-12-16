@@ -1,7 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <defs>
+    <clipPath id="tile"><rect x="0.5" y="0.5" width="23" height="23" rx="6"/></clipPath>
+    <style id="motion">
+@media (prefers-reduced-motion: no-preference) {
+  .anim { transform-box: fill-box; transform-origin: center; }
+  .chat-bubble { animation: chat-bob 4s ease-in-out infinite; }
+  .chat-lines { animation: chat-lines 3.4s ease-in-out infinite; }
+  @keyframes chat-bob {
+    0%, 100% { transform: translateY(0.6px); }
+    50% { transform: translateY(-0.6px); }
+  }
+  @keyframes chat-lines {
+    0%, 100% { opacity: 0.55; }
+    50% { opacity: 1; }
+  }
+  .glint { transform-box: fill-box; transform-origin: center; animation: glint 7.2s linear infinite; animation-delay: -5.60s; }
+  @keyframes glint {
+    0%, 80% { opacity: 0; transform: translateX(-12px); }
+    84% { opacity: 0.32; }
+    90% { opacity: 0.32; transform: translateX(12px); }
+    92%, 100% { opacity: 0; transform: translateX(12px); }
+  }
+}
+    </style>
+  </defs>
   <rect x="0.5" y="0.5" width="23" height="23" rx="6" fill="#0b1220" stroke="#f59e0b" stroke-opacity="0.38"/>
   <g fill="none" stroke="#f59e0b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M6 8.3A2.3 2.3 0 0 1 8.3 6h7.4A2.3 2.3 0 0 1 18 8.3v4.9a2.3 2.3 0 0 1-2.3 2.3h-3.1L9.4 18v-2.5H8.3A2.3 2.3 0 0 1 6 13.2z"/>
-    <path d="M9.4 9.5h5.2M9.4 12h3.1"/>
+    <g class="anim chat-bubble">
+      <path d="M6 8.3A2.3 2.3 0 0 1 8.3 6h7.4A2.3 2.3 0 0 1 18 8.3v4.9a2.3 2.3 0 0 1-2.3 2.3h-3.1L9.4 18v-2.5H8.3A2.3 2.3 0 0 1 6 13.2z"/>
+      <path class="chat-lines" d="M9.4 9.5h5.2M9.4 12h3.1"/>
+    </g>
+  </g>
+  <g clip-path="url(#tile)">
+    <g class="glint" opacity="0">
+      <rect x="-4" y="-30" width="5" height="84" fill="#ffffff" fill-opacity="0.85" transform="rotate(24 12 12)"/>
+    </g>
   </g>
 </svg>

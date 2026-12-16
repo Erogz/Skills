@@ -1,9 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <defs>
+    <clipPath id="tile"><rect x="0.5" y="0.5" width="23" height="23" rx="6"/></clipPath>
+    <style id="motion">
+@media (prefers-reduced-motion: no-preference) {
+  .anim { transform-box: fill-box; transform-origin: center; }
+  .lock-body { animation: lock-breathe 4.4s ease-in-out infinite; }
+  .shackle { animation: lock-shackle 4.4s ease-in-out infinite; }
+  .lock-key { animation: lock-key 3.6s ease-in-out infinite; }
+  @keyframes lock-breathe {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.035); }
+  }
+  @keyframes lock-shackle {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-0.7px); }
+  }
+  @keyframes lock-key {
+    0%, 100% { opacity: 0.55; }
+    50% { opacity: 1; }
+  }
+  .glint { transform-box: fill-box; transform-origin: center; animation: glint 7.2s linear infinite; animation-delay: -4.00s; }
+  @keyframes glint {
+    0%, 80% { opacity: 0; transform: translateX(-12px); }
+    84% { opacity: 0.32; }
+    90% { opacity: 0.32; transform: translateX(12px); }
+    92%, 100% { opacity: 0; transform: translateX(12px); }
+  }
+}
+    </style>
+  </defs>
   <rect x="0.5" y="0.5" width="23" height="23" rx="6" fill="#0b1220" stroke="#fb7185" stroke-opacity="0.38"/>
   <g fill="none" stroke="#fb7185" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="6.4" y="10.8" width="11.2" height="7.4" rx="2"/>
-    <path d="M9 10.8V8.8a3 3 0 0 1 6 0v2"/>
-    <circle cx="12" cy="14" r="1.05" fill="#fb7185" stroke="none"/>
-    <path d="M12 14.2v1.5"/>
+    <rect class="anim lock-body" x="6.4" y="10.8" width="11.2" height="7.4" rx="2"/>
+    <path class="anim shackle" d="M9 10.8V8.8a3 3 0 0 1 6 0v2"/>
+    <g class="lock-key">
+      <circle cx="12" cy="14" r="1.05" fill="#fb7185" stroke="none"/>
+      <path d="M12 14.2v1.5"/>
+    </g>
+  </g>
+  <g clip-path="url(#tile)">
+    <g class="glint" opacity="0">
+      <rect x="-4" y="-30" width="5" height="84" fill="#ffffff" fill-opacity="0.85" transform="rotate(24 12 12)"/>
+    </g>
   </g>
 </svg>

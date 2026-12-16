@@ -1,7 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <defs>
+    <clipPath id="tile"><rect x="0.5" y="0.5" width="23" height="23" rx="6"/></clipPath>
+    <style id="motion">
+@media (prefers-reduced-motion: no-preference) {
+  .anim { transform-box: fill-box; transform-origin: center; }
+  .scan-frame { animation: scan-frame 4.4s ease-in-out infinite; }
+  .scan-check { animation: scan-check 4.4s ease-in-out 0.25s infinite; }
+  @keyframes scan-frame {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.07); }
+  }
+  @keyframes scan-check {
+    0%, 100% { opacity: 0.55; transform: scale(0.97); }
+    50% { opacity: 1; transform: scale(1.03); }
+  }
+  .glint { transform-box: fill-box; transform-origin: center; animation: glint 7.2s linear infinite; animation-delay: -0.80s; }
+  @keyframes glint {
+    0%, 80% { opacity: 0; transform: translateX(-12px); }
+    84% { opacity: 0.32; }
+    90% { opacity: 0.32; transform: translateX(12px); }
+    92%, 100% { opacity: 0; transform: translateX(12px); }
+  }
+}
+    </style>
+  </defs>
   <rect x="0.5" y="0.5" width="23" height="23" rx="6" fill="#0b1220" stroke="#a3e635" stroke-opacity="0.38"/>
   <g fill="none" stroke="#a3e635" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M6.5 9.4V8.4a1.9 1.9 0 0 1 1.9-1.9h1M14.6 6.5h1a1.9 1.9 0 0 1 1.9 1.9v1M17.5 14.6v1a1.9 1.9 0 0 1-1.9 1.9h-1M9.4 17.5h-1a1.9 1.9 0 0 1-1.9-1.9v-1"/>
-    <path d="m9.2 12 1.9 1.9 3.8-3.9"/>
+    <path class="anim scan-frame" d="M6.5 9.4V8.4a1.9 1.9 0 0 1 1.9-1.9h1M14.6 6.5h1a1.9 1.9 0 0 1 1.9 1.9v1M17.5 14.6v1a1.9 1.9 0 0 1-1.9 1.9h-1M9.4 17.5h-1a1.9 1.9 0 0 1-1.9-1.9v-1"/>
+    <path class="anim scan-check" d="m9.2 12 1.9 1.9 3.8-3.9"/>
+  </g>
+  <g clip-path="url(#tile)">
+    <g class="glint" opacity="0">
+      <rect x="-4" y="-30" width="5" height="84" fill="#ffffff" fill-opacity="0.85" transform="rotate(24 12 12)"/>
+    </g>
   </g>
 </svg>

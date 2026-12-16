@@ -12,6 +12,7 @@ this script again whenever an SVG gains text. License: assets/fonts/OFL.txt.
 """
 
 import base64
+import io
 import pathlib
 import re
 import sys
@@ -43,7 +44,8 @@ def charset() -> str:
 
 
 def build(source: pathlib.Path) -> str:
-    font = TTFont(source)
+    font = TTFont(source, recalcTimestamp=False)
+    font.recalcTimestamp = False
     instancer.instantiateVariableFont(font, {"wght": (400, 700), "opsz": 16}, inplace=True)
 
     options = subset.Options()
@@ -57,23 +59,33 @@ def build(source: pathlib.Path) -> str:
     subsetter.populate(text=charset())
     subsetter.subset(font)
 
+    buffer = io.BytesIO()
+    subset.save_font(font, buffer, options)
+    data = buffer.getvalue()
     cache = ASSETS / "fonts" / ".subset.woff2"
-    subset.save_font(font, str(cache), options)
-    return base64.b64encode(cache.read_bytes()).decode()
+    if not cache.exists() or cache.read_bytes() != data:
+        cache.write_bytes(data)
+    return base64.b64encode(data).decode()
 
 
 def inject(svg: pathlib.Path, payload: str) -> None:
     css = ("<style>@font-face{font-family:'Inter';font-style:normal;"
            f"font-weight:400 700;src:url(data:font/woff2;base64,{payload}) "
            "format('woff2')}</style>")
-    text = svg.read_text(encoding="utf-8")
+    raw = svg.read_bytes().decode("utf-8")
+    eol = "\r\n" if "\r\n" in raw else "\n"
+    text = raw.replace("\r\n", "\n")
     if "<style>@font-face" in text:
-        text = re.sub(r"<style>@font-face.*?</style>", css, text, flags=re.S)
+        text = re.sub(r"<style>@font-face.*?</style>", css, text, count=1, flags=re.S)
     elif "<defs>" in text:
         text = text.replace("<defs>", "<defs>" + css, 1)
         text = re.sub(r"(<svg[^>]*>)", r"\1\n  " + NOTE, text, count=1)
-    text = text.replace("'Segoe UI',system-ui,-apple-system,sans-serif", FAMILY)
-    svg.write_text(text, encoding="utf-8")
+    # Only prepend Inter to stacks that do not already lead with it, so repeat
+    # runs stay byte identical instead of stacking "Inter,Inter,...".
+    text = re.sub(r"(?<!Inter,)'Segoe UI',system-ui,-apple-system,sans-serif", FAMILY, text)
+    payload_bytes = text.replace("\n", eol).encode("utf-8")
+    if payload_bytes != raw.encode("utf-8"):
+        svg.write_bytes(payload_bytes)
 
 
 def main() -> int:

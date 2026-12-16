@@ -20,25 +20,204 @@
       <stop offset="0" stop-color="#76b900" stop-opacity="0.10"/>
       <stop offset="1" stop-color="#76b900" stop-opacity="0"/>
     </radialGradient>
+    <style id="motion">
+@media (prefers-reduced-motion: no-preference) {
+  .mote { transform-box: fill-box; transform-origin: center; animation: mote 9s linear infinite; }
+  .motes .mote:nth-child(1) { animation-duration: 8.6s; animation-delay: -1.77s; }
+  .motes .mote:nth-child(2) { animation-duration: 7.4s; animation-delay: -3.14s; }
+  .motes .mote:nth-child(3) { animation-duration: 9.8s; animation-delay: -4.51s; }
+  .motes .mote:nth-child(4) { animation-duration: 7.9s; animation-delay: -5.88s; }
+  .motes .mote:nth-child(5) { animation-duration: 10.4s; animation-delay: -7.25s; }
+  .motes .mote:nth-child(6) { animation-duration: 8.2s; animation-delay: -8.62s; }
+  .motes .mote:nth-child(7) { animation-duration: 9.1s; animation-delay: -0.69s; }
+  .motes .mote:nth-child(8) { animation-duration: 7.7s; animation-delay: -2.06s; }
+  .motes .mote:nth-child(9) { animation-duration: 10.8s; animation-delay: -3.43s; }
+  .motes .mote:nth-child(10) { animation-duration: 8.9s; animation-delay: -4.8s; }
+  .motes .mote:nth-child(11) { animation-duration: 11.2s; animation-delay: -6.17s; }
+  .motes .mote:nth-child(12) { animation-duration: 9.4s; animation-delay: -7.54s; }
+  .motes .mote:nth-child(13) { animation-duration: 8.6s; animation-delay: -8.91s; }
+  .motes .mote:nth-child(14) { animation-duration: 7.4s; animation-delay: -0.98s; }
+  .motes .mote:nth-child(15) { animation-duration: 9.8s; animation-delay: -2.35s; }
+  .motes .mote:nth-child(16) { animation-duration: 7.9s; animation-delay: -3.72s; }
+  .motes .mote:nth-child(17) { animation-duration: 10.4s; animation-delay: -5.09s; }
+  .motes .mote:nth-child(18) { animation-duration: 8.2s; animation-delay: -6.46s; }
+  .motes .mote:nth-child(19) { animation-duration: 9.1s; animation-delay: -7.83s; }
+  .motes .mote:nth-child(20) { animation-duration: 7.7s; animation-delay: -9.2s; }
+  .motes .mote:nth-child(21) { animation-duration: 10.8s; animation-delay: -1.27s; }
+  .motes .mote:nth-child(22) { animation-duration: 8.9s; animation-delay: -2.64s; }
+  .motes .mote:nth-child(23) { animation-duration: 11.2s; animation-delay: -4.01s; }
+  .motes .mote:nth-child(24) { animation-duration: 9.4s; animation-delay: -5.38s; }
+  .motes .mote:nth-child(25) { animation-duration: 8.6s; animation-delay: -6.75s; }
+  .motes .mote:nth-child(26) { animation-duration: 7.4s; animation-delay: -8.12s; }
+  .motes .mote:nth-child(27) { animation-duration: 9.8s; animation-delay: -9.49s; }
+  .motes .mote:nth-child(28) { animation-duration: 7.9s; animation-delay: -1.56s; }
+  .motes .mote:nth-child(29) { animation-duration: 10.4s; animation-delay: -2.93s; }
+  .motes .mote:nth-child(30) { animation-duration: 8.2s; animation-delay: -4.3s; }
+  .motes .mote:nth-child(31) { animation-duration: 9.1s; animation-delay: -5.67s; }
+  .motes .mote:nth-child(32) { animation-duration: 7.7s; animation-delay: -7.04s; }
+  .spark { transform-box: fill-box; transform-origin: center; animation: spark 5.6s ease-in-out infinite; }
+  .sparks .spark:nth-child(1) { animation-duration: 5.2s; animation-delay: -0.83s; }
+  .sparks .spark:nth-child(2) { animation-duration: 4.6s; animation-delay: -1.66s; }
+  .sparks .spark:nth-child(3) { animation-duration: 6.1s; animation-delay: -2.49s; }
+  .sparks .spark:nth-child(4) { animation-duration: 5.8s; animation-delay: -3.32s; }
+  .sparks .spark:nth-child(5) { animation-duration: 7.2s; animation-delay: -4.15s; }
+  .sparks .spark:nth-child(6) { animation-duration: 4.9s; animation-delay: -4.98s; }
+  .sparks .spark:nth-child(7) { animation-duration: 6.4s; animation-delay: -0.61s; }
+  .sparks .spark:nth-child(8) { animation-duration: 5.5s; animation-delay: -1.44s; }
+  .sparks .spark:nth-child(9) { animation-duration: 6.8s; animation-delay: -2.27s; }
+  .sparks .spark:nth-child(10) { animation-duration: 5.1s; animation-delay: -3.1s; }
+  .sparks .spark:nth-child(11) { animation-duration: 6.6s; animation-delay: -3.93s; }
+  .sparks .spark:nth-child(12) { animation-duration: 5.9s; animation-delay: -4.76s; }
+  .bokeh { transform-box: fill-box; transform-origin: center; animation: bokeh 15s ease-in-out infinite; }
+  .bokehs .bokeh:nth-child(1) { animation-duration: 15.5s; animation-delay: -2.15s; }
+  .bokehs .bokeh:nth-child(2) { animation-duration: 18.2s; animation-delay: -4.3s; }
+  .bokehs .bokeh:nth-child(3) { animation-duration: 14.4s; animation-delay: -6.45s; }
+  .bokehs .bokeh:nth-child(4) { animation-duration: 20.0s; animation-delay: -8.6s; }
+  .bokehs .bokeh:nth-child(5) { animation-duration: 16.8s; animation-delay: -10.75s; }
+  .bokehs .bokeh:nth-child(6) { animation-duration: 19.0s; animation-delay: -0.9s; }
+  .bokehs .bokeh:nth-child(7) { animation-duration: 14.9s; animation-delay: -3.05s; }
+  .bokehs .bokeh:nth-child(8) { animation-duration: 21.4s; animation-delay: -5.2s; }
+  @keyframes mote {
+    0% { opacity: 0; transform: translate3d(0, 12px, 0) scale(0.8); }
+    14% { opacity: 1; }
+    68% { opacity: 0.6; }
+    100% { opacity: 0; transform: translate3d(10px, -34px, 0) scale(1.05); }
+  }
+  @keyframes spark {
+    0%, 100% { opacity: 0; transform: scale(0.45) rotate(0deg); }
+    50% { opacity: 0.85; transform: scale(1) rotate(45deg); }
+    62% { opacity: 0.6; transform: scale(0.86) rotate(56deg); }
+  }
+  @keyframes bokeh {
+    0% { opacity: 0; transform: translate3d(0, 10px, 0) scale(0.9); }
+    24% { opacity: 1; }
+    68% { opacity: 0.62; }
+    100% { opacity: 0; transform: translate3d(20px, -24px, 0) scale(1.12); }
+  }
+  .glow-a { transform-box: fill-box; transform-origin: center; animation: glow-a 15s ease-in-out infinite alternate; }
+  .glow-b { transform-box: fill-box; transform-origin: center; animation: glow-b 18s ease-in-out infinite alternate; }
+  @keyframes glow-a {
+    from { transform: translate(0, 0) scale(1.06); }
+    to { transform: translate(18px, -8px) scale(1.12); }
+  }
+  @keyframes glow-b {
+    from { transform: translate(0, 0) scale(1.08); }
+    to { transform: translate(-16px, 8px) scale(1.14); }
+  }
+  .scan-rotor { transform-box: fill-box; transform-origin: center; animation: spin 40s linear infinite; }
+  .halo { transform-box: fill-box; transform-origin: center; animation: halo-pulse 8s ease-in-out infinite; }
+  .shield { transform-box: fill-box; transform-origin: center; animation: shield-breathe 5.2s ease-in-out infinite; }
+  .check { transform-box: fill-box; transform-origin: center; animation: check-pulse 5.2s ease-in-out infinite; }
+  .gate { transform-box: fill-box; transform-origin: center; animation: gate-pop 5.4s ease-in-out infinite; }
+  .g2 { animation-delay: 0.3s; }
+  .g3 { animation-delay: 0.6s; }
+  .sweep { animation: score-sweep 7s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes halo-pulse {
+    0%, 100% { opacity: 0.55; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.03); }
+  }
+  @keyframes shield-breathe {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.035); }
+  }
+  @keyframes check-pulse {
+    0%, 100% { opacity: 0.7; transform: scale(0.97); }
+    50% { opacity: 1; transform: scale(1.03); }
+  }
+  @keyframes gate-pop {
+    0%, 100% { opacity: 0.72; transform: scale(0.96); }
+    50% { opacity: 1; transform: scale(1.06); }
+  }
+  @keyframes score-sweep {
+    0%, 52% { opacity: 0; transform: translateX(-120px); }
+    54% { opacity: 0; }
+    60% { opacity: 0.1; }
+    70% { opacity: 0.1; }
+    76% { opacity: 0; transform: translateX(540px); }
+    77%, 100% { opacity: 0; transform: translateX(-120px); }
+  }
+}
+    </style>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="scard"><rect x="644" y="44" width="508" height="212" rx="18"/></clipPath>
   </defs>
 
   <rect width="1200" height="300" fill="url(#sbg)"/>
   <rect width="1200" height="300" fill="url(#grid)"/>
-  <rect width="1200" height="300" fill="url(#sglowA)"/>
-  <rect width="1200" height="300" fill="url(#sglowB)"/>
+  <rect class="glow-a" width="1200" height="300" fill="url(#sglowA)"/>
+  <rect class="glow-b" width="1200" height="300" fill="url(#sglowB)"/>
   <rect x="0.5" y="0.5" width="1199" height="299" fill="none" stroke="#ffffff" stroke-opacity="0.09"/>
 
+  <g class="motes">
+    <circle class="mote" cx="22" cy="24" r="1.5" fill="#76b900" fill-opacity="0.32" opacity="0"/>
+    <circle class="mote" cx="44" cy="84" r="1.2" fill="#a3e635" fill-opacity="0.345" opacity="0"/>
+    <circle class="mote" cx="18" cy="160" r="1.6" fill="#76b900" fill-opacity="0.37" opacity="0"/>
+    <circle class="mote" cx="36" cy="232" r="1.3" fill="#a3e635" fill-opacity="0.395" opacity="0"/>
+    <circle class="mote" cx="24" cy="280" r="1.5" fill="#76b900" fill-opacity="0.32" opacity="0"/>
+    <circle class="mote" cx="64" cy="14" r="1.3" fill="#a3e635" fill-opacity="0.345" opacity="0"/>
+    <circle class="mote" cx="150" cy="10" r="1.4" fill="#76b900" fill-opacity="0.37" opacity="0"/>
+    <circle class="mote" cx="236" cy="22" r="1.5" fill="#a3e635" fill-opacity="0.395" opacity="0"/>
+    <circle class="mote" cx="270" cy="116" r="1.3" fill="#76b900" fill-opacity="0.32" opacity="0"/>
+    <circle class="mote" cx="262" cy="208" r="1.4" fill="#a3e635" fill-opacity="0.345" opacity="0"/>
+    <circle class="mote" cx="268" cy="284" r="1.3" fill="#76b900" fill-opacity="0.37" opacity="0"/>
+    <circle class="mote" cx="320" cy="14" r="1.4" fill="#a3e635" fill-opacity="0.395" opacity="0"/>
+    <circle class="mote" cx="420" cy="8" r="1.3" fill="#76b900" fill-opacity="0.32" opacity="0"/>
+    <circle class="mote" cx="520" cy="18" r="1.5" fill="#a3e635" fill-opacity="0.345" opacity="0"/>
+    <circle class="mote" cx="610" cy="54" r="1.3" fill="#76b900" fill-opacity="0.37" opacity="0"/>
+    <circle class="mote" cx="624" cy="140" r="1.5" fill="#a3e635" fill-opacity="0.395" opacity="0"/>
+    <circle class="mote" cx="616" cy="226" r="1.3" fill="#76b900" fill-opacity="0.32" opacity="0"/>
+    <circle class="mote" cx="628" cy="286" r="1.4" fill="#a3e635" fill-opacity="0.345" opacity="0"/>
+    <circle class="mote" cx="700" cy="16" r="1.4" fill="#76b900" fill-opacity="0.37" opacity="0"/>
+    <circle class="mote" cx="800" cy="10" r="1.3" fill="#a3e635" fill-opacity="0.395" opacity="0"/>
+    <circle class="mote" cx="900" cy="18" r="1.5" fill="#76b900" fill-opacity="0.32" opacity="0"/>
+    <circle class="mote" cx="1000" cy="12" r="1.3" fill="#a3e635" fill-opacity="0.345" opacity="0"/>
+    <circle class="mote" cx="1100" cy="20" r="1.4" fill="#76b900" fill-opacity="0.37" opacity="0"/>
+    <circle class="mote" cx="1178" cy="60" r="1.5" fill="#a3e635" fill-opacity="0.395" opacity="0"/>
+    <circle class="mote" cx="1164" cy="156" r="1.3" fill="#76b900" fill-opacity="0.32" opacity="0"/>
+    <circle class="mote" cx="1182" cy="244" r="1.6" fill="#a3e635" fill-opacity="0.345" opacity="0"/>
+    <circle class="mote" cx="1152" cy="284" r="1.3" fill="#76b900" fill-opacity="0.37" opacity="0"/>
+    <circle class="mote" cx="320" cy="282" r="1.4" fill="#76b900" fill-opacity="0.395" opacity="0"/>
+    <circle class="mote" cx="520" cy="286" r="1.3" fill="#a3e635" fill-opacity="0.32" opacity="0"/>
+    <circle class="mote" cx="760" cy="286" r="1.4" fill="#76b900" fill-opacity="0.345" opacity="0"/>
+  </g>
+  <g class="sparks">
+    <g class="spark" opacity="0"><path d="M0 -5 L1.15 -1.15 L5 0 L1.15 1.15 L0 5 L-1.15 1.15 L-5 0 L-1.15 -1.15 Z" fill="#a3e635" fill-opacity="0.9" transform="translate(56 56) scale(0.75)"/></g>
+    <g class="spark" opacity="0"><path d="M0 -5 L1.15 -1.15 L5 0 L1.15 1.15 L0 5 L-1.15 1.15 L-5 0 L-1.15 -1.15 Z" fill="#76b900" fill-opacity="0.9" transform="translate(246 260) scale(0.65)"/></g>
+    <g class="spark" opacity="0"><path d="M0 -5 L1.15 -1.15 L5 0 L1.15 1.15 L0 5 L-1.15 1.15 L-5 0 L-1.15 -1.15 Z" fill="#a3e635" fill-opacity="0.9" transform="translate(306 52) scale(0.7)"/></g>
+    <g class="spark" opacity="0"><path d="M0 -5 L1.15 -1.15 L5 0 L1.15 1.15 L0 5 L-1.15 1.15 L-5 0 L-1.15 -1.15 Z" fill="#76b900" fill-opacity="0.9" transform="translate(604 36) scale(0.65)"/></g>
+    <g class="spark" opacity="0"><path d="M0 -5 L1.15 -1.15 L5 0 L1.15 1.15 L0 5 L-1.15 1.15 L-5 0 L-1.15 -1.15 Z" fill="#a3e635" fill-opacity="0.9" transform="translate(1160 100) scale(0.75)"/></g>
+    <g class="spark" opacity="0"><path d="M0 -5 L1.15 -1.15 L5 0 L1.15 1.15 L0 5 L-1.15 1.15 L-5 0 L-1.15 -1.15 Z" fill="#76b900" fill-opacity="0.9" transform="translate(1146 262) scale(0.65)"/></g>
+    <g class="spark" opacity="0"><path d="M0 -5 L1.15 -1.15 L5 0 L1.15 1.15 L0 5 L-1.15 1.15 L-5 0 L-1.15 -1.15 Z" fill="#a3e635" fill-opacity="0.9" transform="translate(84 270) scale(0.7)"/></g>
+    <g class="spark" opacity="0"><path d="M0 -5 L1.15 -1.15 L5 0 L1.15 1.15 L0 5 L-1.15 1.15 L-5 0 L-1.15 -1.15 Z" fill="#76b900" fill-opacity="0.9" transform="translate(1130 36) scale(0.65)"/></g>
+  </g>
+  <g class="bokehs">
+    <circle class="bokeh" cx="80" cy="262" r="8" fill="#76b900" fill-opacity="0.05" opacity="0"/>
+    <circle class="bokeh" cx="228" cy="30" r="8" fill="#a3e635" fill-opacity="0.058" opacity="0"/>
+    <circle class="bokeh" cx="600" cy="270" r="9" fill="#76b900" fill-opacity="0.066" opacity="0"/>
+    <circle class="bokeh" cx="1160" cy="30" r="8" fill="#a3e635" fill-opacity="0.05" opacity="0"/>
+    <circle class="bokeh" cx="1140" cy="280" r="7" fill="#76b900" fill-opacity="0.058" opacity="0"/>
+    <circle class="bokeh" cx="70" cy="44" r="7" fill="#a3e635" fill-opacity="0.066" opacity="0"/>
+  </g>
   <g font-family="Inter,Inter,Inter,Inter,'Segoe UI',system-ui,-apple-system,sans-serif">
     <!-- scan rings and shield -->
-    <circle cx="132" cy="150" r="96" fill="none" stroke="#76b900" stroke-opacity="0.16" stroke-width="1.5" stroke-dasharray="3 9"/>
-    <circle cx="132" cy="150" r="110" fill="none" stroke="#76b900" stroke-opacity="0.07" stroke-width="1"/>
-    <path d="M 132 30 A 120 120 0 0 1 252 150" fill="none" stroke="#76b900" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round"/>
-    <path d="M 132 270 A 120 120 0 0 1 12 150" fill="none" stroke="#76b900" stroke-opacity="0.28" stroke-width="2.5" stroke-linecap="round"/>
-    <circle cx="238" cy="92" r="4" fill="#76b900"/>
-    <circle cx="36" cy="196" r="3" fill="#76b900" fill-opacity="0.6"/>
+    <g class="scan-rotor">
+      <circle cx="132" cy="150" r="96" fill="none" stroke="#76b900" stroke-opacity="0.16" stroke-width="1.5" stroke-dasharray="3 9"/>
+      <circle class="halo" cx="132" cy="150" r="110" fill="none" stroke="#76b900" stroke-opacity="0.07" stroke-width="1"/>
+      <path d="M 132 30 A 120 120 0 0 1 252 150" fill="none" stroke="#76b900" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M 132 270 A 120 120 0 0 1 12 150" fill="none" stroke="#76b900" stroke-opacity="0.28" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="238" cy="92" r="4" fill="#76b900"/>
+      <circle cx="36" cy="196" r="3" fill="#76b900" fill-opacity="0.6"/>
+    </g>
 
-    <path d="M62 82 L122 60 L182 82 V134 C182 170 151 192 122 206 C93 192 62 170 62 134 Z" fill="#76b900" fill-opacity="0.12" stroke="#76b900" stroke-width="3" stroke-linejoin="round"/>
-    <path d="M98 132 L116 150 L148 112" fill="none" stroke="#a3e635" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <g class="shield">
+      <path d="M62 82 L122 60 L182 82 V134 C182 170 151 192 122 206 C93 192 62 170 62 134 Z" fill="#76b900" fill-opacity="0.12" stroke="#76b900" stroke-width="3" stroke-linejoin="round"/>
+      <path class="check" d="M98 132 L116 150 L148 112" fill="none" stroke="#a3e635" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
 
     <!-- identity -->
     <text x="288" y="112" font-size="38" font-weight="700" letter-spacing="-0.8" fill="#f8fafc">SkillSpector</text>
@@ -50,6 +229,29 @@
 
     <!-- score panel -->
     <rect x="644" y="44" width="508" height="212" rx="18" fill="#76b900" fill-opacity="0.05" stroke="#76b900" stroke-opacity="0.28"/>
+    <g class="motes panel-motes">
+      <circle class="mote" cx="656" cy="58" r="1.4" fill="#a3e635" fill-opacity="0.16" opacity="0"/>
+      <circle class="mote" cx="1128" cy="58" r="1.5" fill="#76b900" fill-opacity="0.18" opacity="0"/>
+      <circle class="mote" cx="1136" cy="160" r="1.3" fill="#a3e635" fill-opacity="0.2" opacity="0"/>
+      <circle class="mote" cx="1128" cy="242" r="1.4" fill="#76b900" fill-opacity="0.16" opacity="0"/>
+      <circle class="mote" cx="660" cy="236" r="1.3" fill="#a3e635" fill-opacity="0.18" opacity="0"/>
+      <circle class="mote" cx="790" cy="56" r="1.2" fill="#76b900" fill-opacity="0.2" opacity="0"/>
+      <circle class="mote" cx="1010" cy="56" r="1.3" fill="#a3e635" fill-opacity="0.16" opacity="0"/>
+      <circle class="mote" cx="1080" cy="232" r="1.2" fill="#76b900" fill-opacity="0.18" opacity="0"/>
+      <circle class="mote" cx="704" cy="70" r="1.3" fill="#a3e635" fill-opacity="0.2" opacity="0"/>
+      <circle class="mote" cx="1100" cy="90" r="1.2" fill="#76b900" fill-opacity="0.16" opacity="0"/>
+      <circle class="mote" cx="920" cy="240" r="1.2" fill="#a3e635" fill-opacity="0.18" opacity="0"/>
+    </g>
+    <g class="sparks">
+      <g class="spark" opacity="0"><path d="M0 -5 L1.15 -1.15 L5 0 L1.15 1.15 L0 5 L-1.15 1.15 L-5 0 L-1.15 -1.15 Z" fill="#a3e635" fill-opacity="0.9" transform="translate(670 66) scale(0.5)"/></g>
+      <g class="spark" opacity="0"><path d="M0 -5 L1.15 -1.15 L5 0 L1.15 1.15 L0 5 L-1.15 1.15 L-5 0 L-1.15 -1.15 Z" fill="#76b900" fill-opacity="0.9" transform="translate(1118 68) scale(0.55)"/></g>
+      <g class="spark" opacity="0"><path d="M0 -5 L1.15 -1.15 L5 0 L1.15 1.15 L0 5 L-1.15 1.15 L-5 0 L-1.15 -1.15 Z" fill="#a3e635" fill-opacity="0.9" transform="translate(1114 232) scale(0.5)"/></g>
+    </g>
+    <g clip-path="url(#scard)">
+      <g class="sweep" opacity="0">
+        <rect x="580" y="44" width="160" height="212" fill="url(#sheen)"/>
+      </g>
+    </g>
     <text x="676" y="84" font-size="10.5" font-weight="700" letter-spacing="2.2" fill="#9db87a">RISK SCORE</text>
     <text x="672" y="180" font-size="96" font-weight="700" fill="#76b900">0</text>
     <text x="740" y="178" font-size="20" font-weight="600" fill="#94a3b8">/100</text>
@@ -60,16 +262,22 @@
     <line x1="886" y1="76" x2="886" y2="224" stroke="#ffffff" stroke-opacity="0.08"/>
 
     <g font-size="14.5" fill="#cbd5e1">
-      <circle cx="912" cy="96" r="9" fill="#76b900" fill-opacity="0.14" stroke="#76b900" stroke-opacity="0.45"/>
-      <path d="M908 96 L911.2 99.2 L916.4 92" fill="none" stroke="#a3e635" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <g class="gate g1">
+        <circle cx="912" cy="96" r="9" fill="#76b900" fill-opacity="0.14" stroke="#76b900" stroke-opacity="0.45"/>
+        <path d="M908 96 L911.2 99.2 L916.4 92" fill="none" stroke="#a3e635" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
       <text x="932" y="101">0 findings</text>
 
-      <circle cx="912" cy="130" r="9" fill="#76b900" fill-opacity="0.14" stroke="#76b900" stroke-opacity="0.45"/>
-      <path d="M908 130 L911.2 133.2 L916.4 126" fill="none" stroke="#a3e635" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <g class="gate g2">
+        <circle cx="912" cy="130" r="9" fill="#76b900" fill-opacity="0.14" stroke="#76b900" stroke-opacity="0.45"/>
+        <path d="M908 130 L911.2 133.2 L916.4 126" fill="none" stroke="#a3e635" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
       <text x="932" y="135">100% coverage</text>
 
-      <circle cx="912" cy="164" r="9" fill="#76b900" fill-opacity="0.14" stroke="#76b900" stroke-opacity="0.45"/>
-      <path d="M908 164 L911.2 167.2 L916.4 160" fill="none" stroke="#a3e635" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <g class="gate g3">
+        <circle cx="912" cy="164" r="9" fill="#76b900" fill-opacity="0.14" stroke="#76b900" stroke-opacity="0.45"/>
+        <path d="M908 164 L911.2 167.2 L916.4 160" fill="none" stroke="#a3e635" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
       <text x="932" y="169">gate passed</text>
     </g>
 
