@@ -1298,6 +1298,13 @@ code {
   font-size: 13.5px;
 }
 
+.footer-end {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 22px;
+}
+
 .footer-inner nav {
   display: flex;
   flex-wrap: wrap;
@@ -1314,13 +1321,54 @@ code {
   transition: color 140ms ease;
 }
 
+.motion-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 24px;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  color: var(--muted);
+  font-size: 13.5px;
+  line-height: 1.4;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: color 140ms ease;
+}
+
+.no-js .motion-toggle {
+  display: none;
+}
+
 @media (hover: hover) and (pointer: fine) {
-  .footer-inner a:hover {
+  .footer-inner a:hover,
+  .motion-toggle:hover {
     color: var(--ink);
   }
 }
 
 /* Motion */
+
+.site-header,
+main,
+.site-footer {
+  position: relative;
+  z-index: 1;
+}
+
+.ambient {
+  display: none;
+}
+
+.no-js .ambient {
+  display: none;
+}
+
+.terminal {
+  position: relative;
+}
 
 @keyframes rise-in {
   from {
@@ -1383,6 +1431,203 @@ code {
   }
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  .ambient {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    overflow: hidden;
+    pointer-events: none;
+  }
+
+  .ambient::before,
+  .ambient::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+  }
+
+  .ambient::before {
+    width: 80vmax;
+    height: 80vmax;
+    top: -38vmax;
+    left: -26vmax;
+    background: radial-gradient(circle, rgba(34, 211, 238, 0.1) 0%, rgba(34, 211, 238, 0) 64%);
+    animation: aurora-a 19s ease-in-out infinite alternate;
+  }
+
+  .ambient::after {
+    width: 70vmax;
+    height: 70vmax;
+    right: -24vmax;
+    bottom: -32vmax;
+    background: radial-gradient(circle, rgba(167, 139, 250, 0.09) 0%, rgba(167, 139, 250, 0) 64%);
+    animation: aurora-b 23s ease-in-out infinite alternate;
+  }
+
+  .fx {
+    position: absolute;
+    display: block;
+    width: var(--size);
+    height: var(--size);
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .fx-mote {
+    border-radius: 50%;
+    background: var(--fx);
+    animation: fx-mote var(--dur, 10s) linear var(--delay, 0s) infinite;
+  }
+
+  .fx-spark {
+    background: var(--fx);
+    clip-path: polygon(50% 0, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0 50%, 39% 39%);
+    animation: fx-spark var(--dur, 6s) ease-in-out var(--delay, 0s) infinite;
+  }
+
+  .fx-bokeh {
+    border-radius: 50%;
+    background: radial-gradient(circle, var(--fx) 0%, transparent 68%);
+    animation: fx-bokeh var(--dur, 18s) ease-in-out var(--delay, 0s) infinite;
+  }
+
+  .brand-mark {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: brand-orbit 24s linear infinite;
+  }
+
+  .terminal::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 0;
+    width: 42%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.7), transparent);
+    opacity: 0;
+    pointer-events: none;
+    transform: translate3d(-140%, 0, 0);
+    animation: panel-sweep 1.8s linear 0.45s 1 both;
+  }
+
+  .terminal > * {
+    position: relative;
+    z-index: 1;
+  }
+
+  body.motion-paused .fx,
+  body.motion-paused .ambient::before,
+  body.motion-paused .ambient::after,
+  body.motion-paused .brand-mark,
+  body.motion-paused .terminal::before,
+  body.motion-hidden .fx,
+  body.motion-hidden .ambient::before,
+  body.motion-hidden .ambient::after,
+  body.motion-hidden .brand-mark,
+  body.motion-hidden .terminal::before {
+    animation-play-state: paused;
+  }
+
+  @keyframes aurora-a {
+    from {
+      opacity: 0.6;
+      transform: translate3d(0, 0, 0) scale(1);
+    }
+    to {
+      opacity: 1;
+      transform: translate3d(5vw, 3vh, 0) scale(1.08);
+    }
+  }
+
+  @keyframes aurora-b {
+    from {
+      opacity: 0.55;
+      transform: translate3d(0, 0, 0) scale(1.04);
+    }
+    to {
+      opacity: 1;
+      transform: translate3d(-4vw, -3vh, 0) scale(0.98);
+    }
+  }
+
+  @keyframes fx-mote {
+    0% {
+      opacity: 0;
+      transform: translate3d(0, 14px, 0) scale(0.8);
+    }
+    14% {
+      opacity: 1;
+    }
+    68% {
+      opacity: 0.55;
+    }
+    100% {
+      opacity: 0;
+      transform: translate3d(var(--drift), var(--rise), 0) scale(1.06);
+    }
+  }
+
+  @keyframes fx-spark {
+    0%, 100% {
+      opacity: 0;
+      transform: translate3d(0, 0, 0) scale(0.45) rotate(0deg);
+    }
+    50% {
+      opacity: 1;
+      transform: translate3d(var(--drift), var(--rise), 0) scale(1) rotate(45deg);
+    }
+    62% {
+      opacity: 0.65;
+      transform: translate3d(var(--drift), var(--rise), 0) scale(0.86) rotate(56deg);
+    }
+  }
+
+  @keyframes fx-bokeh {
+    0% {
+      opacity: 0;
+      transform: translate3d(0, 18px, 0) scale(0.9);
+    }
+    24% {
+      opacity: 1;
+    }
+    68% {
+      opacity: 0.6;
+    }
+    100% {
+      opacity: 0;
+      transform: translate3d(var(--drift), var(--rise), 0) scale(1.12);
+    }
+  }
+
+  @keyframes brand-orbit {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  @keyframes panel-sweep {
+    0% {
+      opacity: 0;
+      transform: translate3d(-140%, 0, 0);
+    }
+    18% {
+      opacity: 0.11;
+    }
+    82% {
+      opacity: 0.11;
+    }
+    100% {
+      opacity: 0;
+      transform: translate3d(340%, 0, 0);
+    }
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .hero-copy h1,
   .hero-copy .lead,
@@ -1405,6 +1650,10 @@ code {
 
   .skip-link:focus {
     transform: none;
+  }
+
+  .motion-toggle {
+    display: none;
   }
 }
 
@@ -1496,7 +1745,8 @@ code {
     gap: 4px 18px;
   }
 
-  .footer-inner a {
+  .footer-inner a,
+  .motion-toggle {
     min-height: 40px;
   }
 

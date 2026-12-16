@@ -70,6 +70,107 @@
     });
   });
 
+  const ambient = document.getElementById("ambient");
+  const motionToggle = document.querySelector("[data-motion-toggle]");
+
+  if (ambient) {
+    const palette = [
+      [34, 211, 238],
+      [56, 189, 248],
+      [167, 139, 250],
+      [34, 211, 238],
+      [56, 189, 248],
+      [167, 139, 250],
+      [245, 158, 11],
+      [251, 113, 133],
+      [163, 230, 53],
+    ];
+    let seed = 0x2f6e2b1;
+    const next = () => {
+      seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
+      return seed / 4294967296;
+    };
+    const rgba = (color, alpha) => `rgba(${color[0]}, ${color[1]}, ${color[2]}, ${alpha.toFixed(3)})`;
+    const pickColor = () => palette[Math.floor(next() * palette.length)];
+    const fragment = document.createDocumentFragment();
+
+    function addParticle(className, settings) {
+      const el = document.createElement("i");
+      el.className = `fx ${className}`;
+      el.style.left = `${(3 + next() * 94).toFixed(2)}%`;
+      el.style.top = `${(4 + next() * 92).toFixed(2)}%`;
+      el.style.setProperty("--fx", rgba(settings.color, settings.alpha));
+      el.style.setProperty("--size", `${settings.size.toFixed(2)}px`);
+      el.style.setProperty("--dur", `${settings.duration.toFixed(2)}s`);
+      el.style.setProperty("--delay", `${(-next() * settings.duration).toFixed(2)}s`);
+      el.style.setProperty("--rise", `${(-settings.rise).toFixed(1)}px`);
+      el.style.setProperty("--drift", `${settings.drift.toFixed(1)}px`);
+      fragment.appendChild(el);
+    }
+
+    for (let i = 0; i < 24; i += 1) {
+      addParticle("fx-mote", {
+        color: pickColor(),
+        alpha: 0.34 + next() * 0.26,
+        size: 2 + next() * 3.2,
+        duration: 8.2 + next() * 8.6,
+        rise: 26 + next() * 56,
+        drift: -12 + next() * 28,
+      });
+    }
+
+    for (let i = 0; i < 11; i += 1) {
+      addParticle("fx-spark", {
+        color: pickColor(),
+        alpha: 0.5 + next() * 0.36,
+        size: 6 + next() * 7,
+        duration: 4.8 + next() * 3.4,
+        rise: 4 + next() * 12,
+        drift: -10 + next() * 20,
+      });
+    }
+
+    for (let i = 0; i < 7; i += 1) {
+      addParticle("fx-bokeh", {
+        color: pickColor(),
+        alpha: 0.035 + next() * 0.04,
+        size: 56 + next() * 80,
+        duration: 17 + next() * 11,
+        rise: 18 + next() * 30,
+        drift: -24 + next() * 48,
+      });
+    }
+
+    ambient.appendChild(fragment);
+  }
+
+  if (motionToggle) {
+    const label = motionToggle.querySelector(".motion-toggle-label");
+    const iconUse = motionToggle.querySelector("use");
+
+    function setPaused(paused) {
+      document.body.classList.toggle("motion-paused", paused);
+      motionToggle.classList.toggle("is-paused", paused);
+      if (label) label.textContent = paused ? "Resume motion" : "Pause motion";
+      if (iconUse) iconUse.setAttribute("href", paused ? "#i-play" : "#i-pause");
+      motionToggle.setAttribute(
+        "aria-label",
+        paused ? "Resume ambient motion" : "Pause ambient motion"
+      );
+    }
+
+    motionToggle.addEventListener("click", () => {
+      const paused = !document.body.classList.contains("motion-paused");
+      setPaused(paused);
+      announce(paused ? "Ambient motion paused." : "Ambient motion resumed.");
+    });
+  }
+
+  document.addEventListener("visibilitychange", () => {
+    document.body.classList.toggle("motion-hidden", document.hidden);
+  });
+  if (document.hidden) document.body.classList.add("motion-hidden");
+
   const explorer = document.getElementById("explorer");
   if (!explorer) return;
 
